@@ -745,6 +745,10 @@ img {
   color: var(--text-muted);
 }
 
+[dir="rtl"] .skill-category-title {
+  letter-spacing: normal;
+}
+
 .skill-cloud {
   display: flex;
   flex-wrap: wrap;

@@ -4,9 +4,9 @@ import 'dart:convert';
 /// static pre-rendering (Dart VM) and instant client hydration (browser).
 abstract final class PortfolioDataRaw {
   static const String enJson = r'''{
-  "name": "Ahmed Ameen Greynoon",
-  "title": "Flutter Developer",
-  "bio": "Mobile Application Developer specializing in building scalable mobile applications with Flutter, Dart, Riverpod, Clean Architecture, and MVVM patterns. Proven track record leading mobile workflows, engineering resilient modular architectures, and automating CI/CD delivery pipelines.",
+  "name": "Ahmed Greynoon",
+  "title": "Software Development · IT Support · Customer Experience",
+  "bio": "Versatile Software Developer and Technical Support Specialist bridging mobile and web engineering (Flutter, Dart, WordPress, CI/CD) with hands-on IT infrastructure, ERP/accounting system deployment, and customer-centric technical support. Proven track record delivering reliable software products, resolving complex operational issues, and elevating end-to-end customer experiences.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -41,52 +41,50 @@ abstract final class PortfolioDataRaw {
       "company": "Bootfi",
       "positions": [
         {
-          "role": "Mid-Level Flutter Developer",
-          "period": "Jan 2026 - Present",
-          "employmentType": "Full-time",
+          "role": "Mobile App Developer",
+          "period": "November 2024 – Present",
+          "employmentType": "Full-Time · Hybrid",
           "achievements": [
-            "Architected and built a comprehensive Flutter application from the ground up, alongside developing new features and resolving bugs for two existing mobile projects.",
-            "Partner with Product Managers, UI/UX designers, backend engineers, and QA teams to ensure seamless feature integration and high-quality product delivery.",
-            "Engineered automated mobile CI/CD pipelines using Codemagic and GitHub Actions to streamline internal testing, staging, and production releases for both the Apple App Store and Google Play Store.",
-            "Analyze client concepts and requirements, providing strategic technical feedback and feasibility assessments from a development perspective.",
-            "Conduct rigorous pre-QA feature testing and deliver comprehensive post-launch technical support to guarantee long-term application stability and client satisfaction.",
-            "Execute assigned sprint tasks efficiently, prioritizing workflows to consistently meet critical project milestones and delivery deadlines."
-          ]
-        },
-        {
-          "role": "Junior Flutter Developer",
-          "period": "Nov 2024 - Jan 2026",
-          "employmentType": "Full-time",
-          "achievements": [
-            "Associate building Flutter applications from the ground up, alongside developing new features and resolving bugs for other mobile projects.",
-            "Collaborate with other team members to ensure seamless feature integration and high-quality product delivery.",
-            "Execute assigned sprint tasks efficiently, prioritizing workflows to meet critical project milestones and delivery deadlines consistently."
+            "Architected and built a mobile application from the ground up using Flutter, while continuously shipping new features and resolving bugs across existing codebases.",
+            "Automated CI/CD pipelines with Codemagic and GitHub Actions for staging and production environments, streamlining deployments to both the Apple App Store and Google Play Store.",
+            "Partnered with Product Managers, UI/UX Designers, Backend Engineers, and QA teams to integrate features seamlessly and deliver reliable, production-grade software.",
+            "Evaluated client requirements and product concepts, providing technical feasibility assessments and strategic recommendations early in the development cycle.",
+            "Executed rigorous pre-QA feature validation and led post-launch technical support to maintain long-term application stability and user satisfaction.",
+            "Managed and prioritized sprint deliverables consistently, ensuring on-time execution across critical project milestones."
           ]
         }
       ]
     },
     {
       "id": "alarabiyasoft",
-      "company": "Alarabiyasoft for Systems and Technical Solutions",
+      "company": "Arabia Soft for Systems and Technical Solutions",
       "positions": [
         {
-          "role": "Technical Support Specialist",
-          "period": "11/2024 - present",
-          "employmentType": "Part-time",
+          "role": "Technical Support and Customer Support Specialist",
+          "period": "March 2024 – November 2026",
+          "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Configured operational environments, managed software installations, and conducted comprehensive training to drive client product adoption.",
-            "Resolved complex technical issues and provided detailed diagnostic reports to internal departments to ensure uninterrupted business operations.",
-            "Collaborated cross-functionally with sales and product development teams to align technical solutions with client business models."
+            "Analyzed client business workflows to configure tailored accounting systems, deploying company software, operating environments, and databases across client infrastructure.",
+            "Delivered responsive remote and on-site technical support, diagnosing and resolving complex operational issues to ensure uninterrupted business continuity.",
+            "Stepped in during peak demand and staff absences to maintain service-level standards and team responsiveness.",
+            "Collaborated across internal departments and produced structured status reports on client accounts and open incidents, accelerating issue resolution and driving customer retention."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "wasel-express",
+      "company": "Wasel Express",
+      "positions": [
         {
-          "role": "Technical Support Staff",
-          "period": "03/2023 - 11/2024",
-          "employmentType": "Full-time",
+          "role": "WordPress Developer & Digital Platform Administrator",
+          "period": "January 2024 – March 2024",
+          "employmentType": "Part-Time · On-site",
           "achievements": [
-            "Configured operational environments, managed software installations, and conducted comprehensive training to drive client product adoption.",
-            "Resolved complex technical issues and provided detailed diagnostic reports to internal departments to ensure uninterrupted business operations.",
-            "Collaborated cross-functionally with sales and product development teams to align technical solutions with client business models."
+            "Developed, configured, and maintained the company’s WordPress platform, customizing themes and plugins to maximize site performance, uptime, and stability.",
+            "Translated brand identity and business strategy into an intuitive web architecture aligned with core company objectives.",
+            "Administered the company’s platform and managed its digital product listings and service workflows across the platform, ensuring data accuracy and a streamlined end-to-end user experience.",
+            "Optimized responsiveness across desktop and mobile viewports while enforcing technical SEO and web performance best practices."
           ]
         }
       ]
@@ -96,13 +94,13 @@ abstract final class PortfolioDataRaw {
       "company": "WAN for System & Technologies, Co, LTD",
       "positions": [
         {
-          "role": "Flutter Developer",
-          "period": "2023/05 – 2023/10",
-          "employmentType": "Full Time",
+          "role": "Technical Support Specialist",
+          "period": "May 2023 – October 2023",
+          "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Developed a mobile application using the Flutter framework, focusing on integration with Odoo ERP API.",
-            "Collaborated with other team members to build a petty cash management application, enabling financial reporting and budget tracking for specific projects.",
-            "Utilized GitHub for version control and team collaboration."
+            "Delivered end-to-end desktop support for client workstations, handling Windows OS installations, driver configurations, and endpoint antivirus deployment.",
+            "Deployed and configured Odoo ERP HR modules, establishing static IP addressing and LAN connectivity between client terminals and the central server.",
+            "Installed and configured biometric attendance hardware, onboarding employee records and integrating devices with HR tracking systems."
           ]
         }
       ]
@@ -117,33 +115,133 @@ abstract final class PortfolioDataRaw {
       "location": "Al Mukalla, Yemen"
     }
   ],
-  "skills": [
-    "Flutter",
-    "Dart",
-    "Riverpod",
-    "Bloc",
-    "Clean Architecture",
-    "MVVM",
-    "REST APIs",
-    "SQL",
-    "SQLite",
-    "Firebase",
-    "Analytics",
-    "Google Play store",
-    "Apple Store",
-    "Codemagic",
-    "Sentry",
-    "Microsoft Clarity",
-    "GitHub Actions",
-    "Git",
-    "GitKraken",
-    "FVM",
-    "AI agents",
-    "Figma",
-    "Xcode",
-    "Android Studio",
-    "Windows",
-    "Linux/macOS"
+  "skillCategories": [
+    {
+      "id": "mobile-web",
+      "title": "Mobile & Web Development",
+      "skills": [
+        "Flutter",
+        "Dart",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "WordPress",
+        "Responsive Design",
+        "Animations"
+      ]
+    },
+    {
+      "id": "engineering-quality",
+      "title": "Software Engineering & Quality",
+      "skills": [
+        "OOP",
+        "Clean Architecture",
+        "State Management",
+        "RESTful APIs",
+        "QA Testing",
+        "Code Review",
+        "UI/UX Optimization"
+      ]
+    },
+    {
+      "id": "databases-backend",
+      "title": "Databases & Backend Platforms",
+      "skills": [
+        "SQL",
+        "SQLite",
+        "Oracle Database",
+        "Microsoft SQL Server",
+        "Firebase",
+        "Supabase",
+        "Odoo ERP"
+      ]
+    },
+    {
+      "id": "cicd-observability",
+      "title": "CI/CD, Monitoring & Analytics",
+      "skills": [
+        "CI/CD",
+        "GitHub Actions",
+        "Codemagic",
+        "Sentry",
+        "Google Analytics",
+        "DataDog"
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "title": "Developer Tools",
+      "skills": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Android Studio",
+        "Postman",
+        "Figma"
+      ]
+    },
+    {
+      "id": "ai-engineering",
+      "title": "AI & Agentic Engineering",
+      "skills": [
+        "Antigravity",
+        "Gemini",
+        "ChatGPT",
+        "Claude",
+        "OpenCode",
+        "Skills",
+        "Rules",
+        "MCP",
+        "AI Agents",
+        "Prompt Engineering",
+        "Workflow Automation",
+        "AI Agent Architecture",
+        "Multi-Agent Systems",
+        "Workflow Orchestration"
+      ]
+    },
+    {
+      "id": "it-support-infra",
+      "title": "IT Support & Infrastructure",
+      "skills": [
+        "Technical Support",
+        "Software Deployment",
+        "Environment Setup",
+        "Troubleshooting",
+        "Incident Management",
+        "OS Configuration",
+        "LAN & IP Networking",
+        "Biometric Systems Setup"
+      ]
+    },
+    {
+      "id": "tech-support-tools",
+      "title": "Technical Support Tools",
+      "skills": [
+        "AnyDesk",
+        "TeamViewer",
+        "RustDesk",
+        "UltraViewer",
+        "Windows Remote Desktop (RDP)",
+        "Chrome Remote Desktop",
+        "PowerShell",
+        "Command Prompt (CMD)",
+        "Windows Event Viewer",
+        "SQL Server Management Studio (SSMS)",
+        "Oracle SQL Developer"
+      ]
+    },
+    {
+      "id": "business-product",
+      "title": "Business, Product & Domain",
+      "skills": [
+        "Product Management",
+        "Business Requirements Analysis",
+        "Technical Reporting",
+        "Accounting Fundamentals",
+        "SEO"
+      ]
+    }
   ],
   "projects": [
     {
@@ -295,9 +393,9 @@ abstract final class PortfolioDataRaw {
 }''';
 
   static const String arJson = r'''{
-  "name": "أحمد أمين قرينون",
-  "title": "مطور تطبيقات فلاتر",
-  "bio": "مطور تطبيقات جوال متخصص في بناء تطبيقات قابلة للتوسع باستخدام Flutter و Dart و Riverpod ومعمارية Clean Architecture ونمط MVVM. أمتلك سجلاً حافلاً في قيادة دورة حياة تطوير تطبيقات الجوال، وهندسة معمارية برمجية معيارية ومرنة، وأتمتة مسارات النشر والتسليم المستمر (CI/CD).",
+  "name": "أحمد قرينون",
+  "title": "تطوير البرمجيات · الدعم الفني · تجربة العملاء",
+  "bio": "مطور برمجيات وأخصائي دعم فني متعدد المهارات، يجمع بين هندسة تطبيقات الجوال والويب (Flutter و Dart و WordPress و CI/CD) والخبرة العملية في البنية التحتية لتقنية المعلومات، وتهيئة أنظمة المحاسبة وتخطيط الموارد (ERP)، والدعم الفني المتمحور حول العملاء. أمتلك سجلاً حافلاً في تسليم منتجات برمجية موثوقة، وحل المشكلات التشغيلية المعقدة، والارتقاء بتجربة العملاء من البداية إلى النهاية.",
   "socialLinks": [
     {
       "label": "لينكد إن",
@@ -323,29 +421,19 @@ abstract final class PortfolioDataRaw {
   "companyExperiences": [
     {
       "id": "bootfi",
-      "company": "بوتفاي",
+      "company": "Bootfi",
       "positions": [
         {
-          "role": "مطور تطبيقات فلاتر (Mid-Level)",
-          "period": "يناير 2026 - حتى الآن",
-          "employmentType": "دوام كامل",
+          "role": "مطور تطبيقات موبايل",
+          "period": "نوفمبر 2024 – حتى الآن",
+          "employmentType": "دوام كامل · عمل هجين",
           "achievements": [
-            "تصميم وبناء تطبيق فلاتر متكامل من الصفر، إلى جانب تطوير ميزات جديدة وإصلاح الأخطاء البرمجية لمشروعي جوال قائمين.",
-            "التعاون والتنسيق الوثيق مع مديري المنتجات ومصممي تجربة وواجهة المستخدم (UI/UX) ومهندسي الواجهات الخلفية وفرق ضمان الجودة، لضمان تكامل الميزات بسلاسة وتسليم منتجات برمجية عالية الجودة.",
-            "هندسة وأتمتة مسارات النشر والتسليم المستمر (CI/CD) للجوال باستخدام Codemagic و GitHub Actions، لتسهيل عمليات الاختبار الداخلي والتجهيز والإطلاق لمتجري App Store و Google Play.",
-            "تحليل متطلبات وأفكار العملاء، وتقديم استشارات وملاحظات تقنية استراتيجية وتقييمات للجدوى الفنية من منظور تطويري.",
-            "إجراء اختبارات دقيقة للميزات قبل تسليمها لفريق ضمان الجودة (Pre-QA)، وتقديم دعم تقني شامل بعد الإطلاق لضمان استقرار التطبيقات ورضا العملاء.",
-            "إنجاز المهام الموكلة في دورات العمل (Sprints) بكفاءة عالية، وترتيب أولويات العمل للالتزام بالمواعيد النهائية وتحقيق معالم المشروع الأساسية باستمرار."
-          ]
-        },
-        {
-          "role": "مطور تطبيقات فلاتر مبتدئ (Junior)",
-          "period": "نوفمبر 2024 - يناير 2026",
-          "employmentType": "دوام كامل",
-          "achievements": [
-            "المساهمة في بناء تطبيقات فلاتر من الصفر، بالإضافة إلى تطوير ميزات جديدة ومعالجة المشاكل البرمجية في مشاريع جوال أخرى.",
-            "التعاون المستمر مع أعضاء الفريق لضمان تكامل الميزات بسلاسة وتسليم منتجات برمجية ذات كفاءة وجودة عالية.",
-            "تنفيذ مهام دورات العمل (Sprints) بفاعلية، وترتيب الأولويات لتحقيق الأهداف الرئيسية للمشاريع والالتزام بمواعيد التسليم."
+            "تصميم وبناء تطبيق موبايل من الصفر بواسطة إطار عمل Flutter، بالإضافة إلى إضافة ميزات جديدة وإصلاح الأخطاء لمشاريع قائمة.",
+            "بناء مسارات النشر والتكامل (CI/CD) باستخدام Codemagic وGitHub Actions لبيئات الاختبار (Testing) والرسمي (Production)، والإطلاق على متجري Apple App Store و Google Play Store.",
+            "التعاون مع فرق العمل متعددة التخصصات (مديري المنتجات، مصممي UI/UX، مهندسي Backend، وفرق QA) لضمان تكامل الميزات بسلاسة وتسليم منتجات برمجية عالية الجودة.",
+            "تحليل أفكار ومتطلبات العملاء، وتقديم ملاحظات تقنية استراتيجية وتقييمات للجدوى الفنية من منظور التطوير البرمجي.",
+            "إجراء اختبارات دقيقة للميزات قبل مرحلة ضمان الجودة (Pre-QA)، وتقديم دعم فني شامل بعد الإطلاق لضمان استقرار التطبيقات على المدى الطويل ورضا العملاء.",
+            "تنفيذ مهام السبرينت (Sprint) الموكلة بكفاءة، وترتيب أولويات سير العمل للالتزام المستمر بمراحل المشاريع الحرجة ومواعيد التسليم النهائية."
           ]
         }
       ]
@@ -355,39 +443,47 @@ abstract final class PortfolioDataRaw {
       "company": "العربية سوفت للأنظمة والحلول التقنية",
       "positions": [
         {
-          "role": "أخصائي دعم فني",
-          "period": "11/2024 - حتى الآن",
-          "employmentType": "دوام جزئي",
+          "role": "أخصائي دعم فني وخدمة عملاء",
+          "period": "مارس 2024 – نوفمبر 2026",
+          "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
-            "تهيئة بيئات العمل التشغيلية، وإدارة تثبيت الأنظمة البرمجية، وتقديم تدريب شامل لتمكين العملاء ومساعدتهم على تبني واستخدام الأنظمة بكفاءة.",
-            "تشخيص وحل المشكلات التقنية المعقدة، وتقديم تقارير تشخيصية تفصيلية للإدارات المعنية لضمان استمرارية سير الأعمال دون انقطاع.",
-            "التعاون والتنسيق المشترك مع فريقي المبيعات وتطوير المنتجات لمواءمة الحلول التقنية مع نماذج واحتياجات أعمال العملاء."
+            "فهم نماذج أعمال العملاء ومواءمة الأنظمة المحاسبية لتلبية احتياجاتهم التشغيلية، وتثبيت منتجات الشركة وتهيئة بيئات التشغيل وقواعد البيانات اللازمة على أجهزتهم.",
+            "تقديم الدعم الفني الشامل عن بُعد وميدانياً ومعالجة استفسارات العملاء وحل المشكلات والتحديات التقنية بشكل احترافي لضمان استمرارية الأعمال دون انقطاع.",
+            "مساندة الفريق خلال فترات ضغط العمل وذروة الطلب، وتوفير التغطية البديلة أثناء غياب الموظفين لضمان الحفاظ على جودة ومستوى الخدمة.",
+            "التنسيق المستمر مع الأقسام الداخلية ورفع تقارير دورية حول حالة العملاء والمشكلات القائمة؛ لتسريع الحلول، رفع رضا العملاء، ودعم نمو الإيرادات."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "wasel-express",
+      "company": "واصل إكسبريس",
+      "positions": [
         {
-          "role": "مسؤول دعم فني",
-          "period": "03/2023 - 11/2024",
-          "employmentType": "دوام كامل",
+          "role": "مطور ووردبريس ومدير منصة",
+          "period": "يناير 2024 – مارس 2024",
+          "employmentType": "دوام جزئي · عمل حضوري",
           "achievements": [
-            "تهيئة بيئات العمل التشغيلية، وإدارة تثبيت الأنظمة البرمجية، وتقديم تدريب شامل لتمكين العملاء من استخدام الأنظمة بكفاءة.",
-            "تشخيص وحل المشكلات التقنية وتقديم تقارير دقيقة للإدارات المعنية لضمان استمرارية العمل دون معوقات.",
-            "التعاون والتنسيق مع فريقي المبيعات وتطوير المنتجات لمواءمة الحلول الفنية مع متطلبات العملاء."
+            "بناء وتهيئة وإدارة منصة الشركة المعتمدة على نظام WordPress، وتخصيص القوالب والإضافات لتحقيق الأداء الأمثل وضمان أعلى مستويات التوافر والاستقرار.",
+            "ترجمة استراتيجية الشركة وهويتها البصرية إلى بنية ويب بديهية وسهلة الاستخدام، مع ضمان توافق المنصة الرقمية باستمرار مع رؤية الشركة ورسالتها الأساسية.",
+            "إدارة منصة الشركة والإشراف على منتجات وخدماتها الرقمية عبر المنصة وإدارتها مع الحفاظ على دقة البيانات وتحسين رحلة المستخدم من البداية إلى النهاية.",
+            "ضمان التجاوب الكامل للمنصة عبر بيئات الهواتف المحمولة وأجهزة سطح المكتب، مع الالتزام بمعايير أداء الويب وأفضل ممارسات تحسين محركات البحث (SEO)."
           ]
         }
       ]
     },
     {
       "id": "wan-technologies",
-      "company": "شركة وان للأنظمة والتقنيات المحدودة",
+      "company": "وان للأنظمة والتقنيات المحدودة",
       "positions": [
         {
-          "role": "مطور تطبيقات فلاتر",
-          "period": "2023/05 – 2023/10",
-          "employmentType": "دوام كامل",
+          "role": "أخصائي دعم فني",
+          "period": "مايو 2023 – أكتوبر 2023",
+          "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
-            "تطوير تطبيق جوال باستخدام إطار العمل Flutter، والتركيز على التكامل والربط مع واجهات برمجة تطبيقات نظام Odoo ERP.",
-            "التعاون مع أعضاء الفريق في بناء تطبيق لإدارة العُهد النقدية، مما أتاح استخراج التقارير المالية ومتابعة ميزانيات المشاريع بدقة.",
-            "استخدام GitHub لإدارة التحكم بالإصدارات والتنسيق البرمجي الفعال بين أعضاء الفريق."
+            "تقديم دعم فني شامل لأجهزة سطح المكتب الخاصة بالعملاء بما في ذلك تثبيت أنظمة التشغيل وإعداد التعريفات ونشر برامج مكافحة الفيروسات.",
+            "تهيئة نظام موارد بشرية (Odoo ERP)، وإعداد عناوين IP لربط أجهزة العملاء بالخادم الرئيسي عبر الشبكة المحلية.",
+            "إعداد وتجهيز أجهزة البصمة مع إدخال وتهيئة بيانات الشركة وموظفيها وربط أنظمة الحضور والانصراف البيومترية (البصمة) لدعم عمليات الموارد البشرية."
           ]
         }
       ]
@@ -400,6 +496,44 @@ abstract final class PortfolioDataRaw {
       "institution": "جامعة حضرموت",
       "period": "09/2018 – 09/2022",
       "location": "المكلا، اليمن"
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "mobile-web",
+      "title": "تطوير الجوال والويب"
+    },
+    {
+      "id": "engineering-quality",
+      "title": "هندسة البرمجيات وضمان الجودة"
+    },
+    {
+      "id": "databases-backend",
+      "title": "قواعد البيانات والمنصات الخلفية"
+    },
+    {
+      "id": "cicd-observability",
+      "title": "الأتمتة والمراقبة والتحليلات"
+    },
+    {
+      "id": "dev-tools",
+      "title": "أدوات التطوير"
+    },
+    {
+      "id": "ai-engineering",
+      "title": "الذكاء الاصطناعي والوكلاء الذكيون"
+    },
+    {
+      "id": "it-support-infra",
+      "title": "الدعم الفني والبنية التحتية"
+    },
+    {
+      "id": "tech-support-tools",
+      "title": "أدوات الدعم الفني"
+    },
+    {
+      "id": "business-product",
+      "title": "الأعمال وإدارة المنتجات"
     }
   ],
   "projects": [

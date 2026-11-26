@@ -22,12 +22,18 @@ class SkillsSection extends StatelessComponent {
         .text(strings.sections.skillsTitle),
       ]),
       div(classes: 'skills-container', [
-        div(classes: 'skill-cloud', [
-          for (final skill in PortfolioData.skills)
-            span(classes: 'skill-tag', [
-              .text(skill),
+        for (final category in PortfolioData.skillCategories)
+          div(classes: 'skill-category', [
+            h3(classes: 'skill-category-title', [
+              .text(category.title.get(locale)),
             ]),
-        ]),
+            div(classes: 'skill-cloud', [
+              for (final skill in category.skills)
+                span(classes: 'skill-tag', [
+                  .text(skill),
+                ]),
+            ]),
+          ]),
       ]),
     ]);
   }

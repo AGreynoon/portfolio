@@ -3,6 +3,7 @@ import '../models/education_model.dart';
 import '../models/experience_model.dart';
 import '../models/localized_text_model.dart';
 import '../models/project_model.dart';
+import '../models/skill_model.dart';
 
 class PortfolioData {
   static final Map<String, dynamic> _en = PortfolioDataRaw.en;
@@ -41,7 +42,11 @@ class PortfolioData {
 
   static final List<EducationModel> education = _buildEducation();
 
-  static final List<String> skills = List<String>.from(_en['skills'] as List);
+  static final List<SkillCategoryModel> skillCategories = _buildSkillCategories();
+
+  static final List<String> skills = [
+    for (final category in skillCategories) ...category.skills,
+  ];
 
   static final List<ProjectModel> projects = _buildProjects();
 
@@ -173,6 +178,31 @@ class PortfolioData {
             repoUrl: pMap['repoUrl'] as String?,
             liveUrl: pMap['liveUrl'] as String?,
             apkUrl: pMap['apkUrl'] as String?,
+          );
+        }(),
+      ],
+    ];
+  }
+
+  static List<SkillCategoryModel> _buildSkillCategories() {
+    final enList = (_en['skillCategories'] as List?) ?? [];
+    final arList = (_ar['skillCategories'] as List?) ?? [];
+
+    return [
+      for (final enCat in enList) ...[
+        () {
+          final cMap = enCat as Map<String, dynamic>;
+          final arCat = (arList.firstWhere(
+            (c) => c['id'] == cMap['id'],
+            orElse: () => cMap,
+          ) as Map<String, dynamic>);
+
+          return SkillCategoryModel(
+            title: LocalizedTextModel(
+              en: cMap['title'] as String,
+              ar: (arCat['title'] ?? cMap['title']) as String,
+            ),
+            skills: (cMap['skills'] as List).cast<String>(),
           );
         }(),
       ],

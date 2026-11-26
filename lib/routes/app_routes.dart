@@ -15,13 +15,13 @@ abstract final class AppRoutes {
   static List<Route> get routes => [
     Route(
       path: home,
-      title: 'Ahmed Ameen Greynoon | Portfolio',
+      title: 'Ahmed Greynoon | Portfolio',
       builder: (context, state) => const HomePage(),
     ),
     for (final project in PortfolioData.projects)
       Route(
         path: AppRoutes.project(project.id),
-        title: '${project.title.en} | Ahmed Ameen Greynoon',
+        title: '${project.title.en} | Ahmed Greynoon',
         builder: (context, state) => ProjectDetailPage(
           id: project.id,
         ),

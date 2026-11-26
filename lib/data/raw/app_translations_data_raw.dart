@@ -38,7 +38,7 @@ abstract final class AppTranslationsDataRaw {
     "directWhatsApp": "Direct WhatsApp: +967 734 633 105"
   },
   "footer": {
-    "copyright": "© 2026 Ahmed Ameen Greynoon. Crafted with Jaspr (Dart)."
+    "copyright": "© 2026 Ahmed Greynoon. Crafted with Jaspr (Dart)."
   },
   "actions": {
     "playStore": "Google Play",
@@ -86,7 +86,7 @@ abstract final class AppTranslationsDataRaw {
     "directWhatsApp": "واتساب مباشر: 105 633 734 967+"
   },
   "footer": {
-    "copyright": "© 2026 أحمد أمين قرينون. صُمم بأناقة باستخدام Jaspr (Dart)."
+    "copyright": "© 2026 أحمد قرينون. صُمم بأناقة باستخدام Jaspr (Dart)."
   },
   "actions": {
     "playStore": "جوجل بلاي",
