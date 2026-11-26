@@ -9,7 +9,12 @@
             "toolArgs": [
                 "--define=jaspr.dev.web=build/jaspr"
             ],
-            "preLaunchTask": "jaspr: build"
+            "preLaunchTask": "jaspr: build",
+            "serverReadyAction": {
+                "pattern": "Serving at http://[^:]+:([0-9]+)",
+                "uriFormat": "http://localhost:%s",
+                "action": "openExternally"
+            }
         },
         {
             "name": "Jaspr: Debug Server (Quick Start)",
@@ -18,7 +23,12 @@
             "program": "lib/main.server.dart",
             "toolArgs": [
                 "--define=jaspr.dev.web=build/jaspr"
-            ]
+            ],
+            "serverReadyAction": {
+                "pattern": "Serving at http://[^:]+:([0-9]+)",
+                "uriFormat": "http://localhost:%s",
+                "action": "openExternally"
+            }
         }
     ]
 }

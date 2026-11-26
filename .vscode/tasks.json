@@ -6,7 +6,8 @@
             "type": "shell",
             "command": "jaspr",
             "args": [
-                "serve"
+                "serve",
+                "--launch-in-chrome"
             ],
             "problemMatcher": [],
             "group": {
