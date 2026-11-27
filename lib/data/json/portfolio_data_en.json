@@ -1,7 +1,7 @@
 {
   "name": "Ahmed Greynoon",
-  "title": "Software Engineer | Mobile & Web Development | Technical & Customer Support Specialist",
-  "bio": "Software Engineer building scalable mobile and web applications with the Flutter framework alongside web technologies (HTML, CSS, JavaScript, WordPress), while expanding into Vue and React—with hands-on experience setting up CI/CD pipelines and deploying to Google Play, Apple App Store, and web hosting platforms. Also an experienced Technical & Customer Support Specialist—understanding client needs, deploying accounting and HR systems, resolving complex issues, and serving customers to ensure lasting satisfaction.",
+  "title": "Software Engineer | Mobile & Web Development | Technical Solutions",
+  "bio": "Software Engineer and Mobile & Web Developer with experience building applications using Flutter and web technologies, including Vue 3 and WordPress. Skilled in CI/CD automation and application deployment, with additional experience in technical support, software implementation, business requirements analysis, and delivering practical technology solutions to meet client needs.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -52,17 +52,29 @@
     },
     {
       "id": "alarabiyasoft",
-      "company": "Arabia Soft for Systems and Technical Solutions",
+      "company": "Arabia Soft for Systems & Technical Solutions",
       "positions": [
         {
-          "role": "Technical Support and Customer Support Specialist",
-          "period": "March 2024 – November 2026",
+          "role": "Technical Support & Customer Solutions Specialist",
+          "period": "November 2024 – November 2026",
+          "employmentType": "Part-Time · Remote",
+          "achievements": [
+            "Continued providing remote technical support and customer service to existing clients.",
+            "Followed up on customer inquiries and technical issues, helping resolve problems and maintain service continuity.",
+            "Assisted customers with system usage and provided guidance when needed.",
+            "Coordinated with internal teams to address outstanding technical issues and customer requirements."
+          ]
+        },
+        {
+          "role": "Technical Support & Customer Solutions Specialist",
+          "period": "March 2024 – October 2024",
           "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Analyzed client business workflows to configure tailored accounting systems, deploying company software, operating environments, and databases across client infrastructure.",
-            "Delivered responsive remote and on-site technical support, diagnosing and resolving complex operational issues to ensure uninterrupted business continuity.",
-            "Stepped in during peak demand and staff absences to maintain service-level standards and team responsiveness.",
-            "Collaborated across internal departments and produced structured status reports on client accounts and open incidents, accelerating issue resolution and driving customer retention."
+            "Analyzed clients' business requirements and operational challenges to identify suitable accounting and HR software solutions.",
+            "Explained product capabilities and demonstrated how the system could address clients' business needs, supporting pre-sales activities.",
+            "Configured and customized accounting and HR systems according to clients' business activities and operational requirements.",
+            "Handled software deployment, environment setup, database configuration, and technical troubleshooting.",
+            "Provided customer guidance and occasional training to support effective system adoption."
           ]
         }
       ]
@@ -117,59 +129,59 @@
       "skills": [
         "Flutter",
         "Dart",
-        "HTML",
-        "CSS",
+        "Vue 3",
+        "HTML5",
+        "CSS3",
         "JavaScript",
         "WordPress",
         "Responsive Design",
-        "Animations"
+        "UI Animations"
       ]
     },
     {
       "id": "engineering-quality",
-      "title": "Software Engineering & Quality",
+      "title": "Software Engineering",
       "skills": [
-        "OOP",
+        "Object-Oriented Programming (OOP)",
         "Clean Architecture",
         "State Management",
         "RESTful APIs",
-        "QA Testing",
         "Code Review",
+        "QA Testing",
         "UI/UX Optimization"
       ]
     },
     {
       "id": "databases-backend",
-      "title": "Databases & Backend Platforms",
+      "title": "Databases & Backend Services",
       "skills": [
         "SQL",
         "SQLite",
         "Oracle Database",
         "Microsoft SQL Server",
         "Firebase",
-        "Supabase",
-        "HR Systems"
+        "Supabase"
       ]
     },
     {
       "id": "cicd-observability",
-      "title": "CI/CD, Monitoring & Analytics",
+      "title": "CI/CD, Deployment & Monitoring",
       "skills": [
         "CI/CD",
         "GitHub Actions",
         "Codemagic",
         "Sentry",
         "Google Analytics",
-        "DataDog"
+        "Datadog"
       ]
     },
     {
       "id": "dev-tools",
-      "title": "Developer Tools",
+      "title": "Development Tools",
       "skills": [
         "Git",
         "GitHub",
-        "VS Code",
+        "Visual Studio Code",
         "Android Studio",
         "Postman",
         "Figma"
@@ -177,22 +189,22 @@
     },
     {
       "id": "ai-engineering",
-      "title": "AI & Agentic Engineering",
+      "title": "AI & Agentic Development",
       "skills": [
+        "AI Agents",
+        "Prompt Engineering",
+        "Workflow Automation",
+        "Agent Architecture",
+        "Multi-Agent Systems",
+        "Workflow Orchestration",
+        "MCP",
+        "Skills",
+        "Rules",
         "Antigravity",
         "Gemini",
         "ChatGPT",
         "Claude",
-        "OpenCode",
-        "Skills",
-        "Rules",
-        "MCP",
-        "AI Agents",
-        "Prompt Engineering",
-        "Workflow Automation",
-        "AI Agent Architecture",
-        "Multi-Agent Systems",
-        "Workflow Orchestration"
+        "OpenCode"
       ]
     },
     {
@@ -201,10 +213,10 @@
       "skills": [
         "Technical Support",
         "Software Deployment",
-        "Environment Setup",
+        "Environment Configuration",
         "Troubleshooting",
         "Incident Management",
-        "OS Configuration",
+        "Windows Administration",
         "LAN & IP Networking",
         "Biometric Systems Setup"
       ]
@@ -228,10 +240,12 @@
     },
     {
       "id": "business-product",
-      "title": "Business, Product & Domain",
+      "title": "Business & Technical Solutions",
       "skills": [
-        "Product Management",
         "Business Requirements Analysis",
+        "Product Management",
+        "Software Implementation",
+        "Customer Support",
         "Technical Reporting",
         "Accounting Fundamentals",
         "SEO"

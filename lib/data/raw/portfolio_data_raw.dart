@@ -5,8 +5,8 @@ import 'dart:convert';
 abstract final class PortfolioDataRaw {
   static const String enJson = r'''{
   "name": "Ahmed Greynoon",
-  "title": "Software Engineer | Mobile & Web Development | Technical & Customer Support Specialist",
-  "bio": "Software Engineer building scalable mobile and web applications with the Flutter framework alongside web technologies (HTML, CSS, JavaScript, WordPress), while expanding into Vue and React—with hands-on experience setting up CI/CD pipelines and deploying to Google Play, Apple App Store, and web hosting platforms. Also an experienced Technical & Customer Support Specialist—understanding client needs, deploying accounting and HR systems, resolving complex issues, and serving customers to ensure lasting satisfaction.",
+  "title": "Software Engineer | Mobile & Web Development | Technical Solutions",
+  "bio": "Software Engineer and Mobile & Web Developer with experience building applications using Flutter and web technologies, including Vue 3 and WordPress. Skilled in CI/CD automation and application deployment, with additional experience in technical support, software implementation, business requirements analysis, and delivering practical technology solutions to meet client needs.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -57,17 +57,29 @@ abstract final class PortfolioDataRaw {
     },
     {
       "id": "alarabiyasoft",
-      "company": "Arabia Soft for Systems and Technical Solutions",
+      "company": "Arabia Soft for Systems & Technical Solutions",
       "positions": [
         {
-          "role": "Technical Support and Customer Support Specialist",
-          "period": "March 2024 – November 2026",
+          "role": "Technical Support & Customer Solutions Specialist",
+          "period": "November 2024 – November 2026",
+          "employmentType": "Part-Time · Remote",
+          "achievements": [
+            "Continued providing remote technical support and customer service to existing clients.",
+            "Followed up on customer inquiries and technical issues, helping resolve problems and maintain service continuity.",
+            "Assisted customers with system usage and provided guidance when needed.",
+            "Coordinated with internal teams to address outstanding technical issues and customer requirements."
+          ]
+        },
+        {
+          "role": "Technical Support & Customer Solutions Specialist",
+          "period": "March 2024 – October 2024",
           "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Analyzed client business workflows to configure tailored accounting systems, deploying company software, operating environments, and databases across client infrastructure.",
-            "Delivered responsive remote and on-site technical support, diagnosing and resolving complex operational issues to ensure uninterrupted business continuity.",
-            "Stepped in during peak demand and staff absences to maintain service-level standards and team responsiveness.",
-            "Collaborated across internal departments and produced structured status reports on client accounts and open incidents, accelerating issue resolution and driving customer retention."
+            "Analyzed clients' business requirements and operational challenges to identify suitable accounting software solutions.",
+            "Explained product capabilities and demonstrated how the system could address clients' business needs, supporting pre-sales activities.",
+            "Configured and customized accounting systems according to clients' business activities and operational requirements.",
+            "Handled software deployment, environment setup, database configuration, and technical troubleshooting.",
+            "Provided customer guidance and occasional training to support effective system adoption."
           ]
         }
       ]
@@ -122,59 +134,59 @@ abstract final class PortfolioDataRaw {
       "skills": [
         "Flutter",
         "Dart",
-        "HTML",
-        "CSS",
+        "Vue 3",
+        "HTML5",
+        "CSS3",
         "JavaScript",
         "WordPress",
         "Responsive Design",
-        "Animations"
+        "UI Animations"
       ]
     },
     {
       "id": "engineering-quality",
-      "title": "Software Engineering & Quality",
+      "title": "Software Engineering",
       "skills": [
-        "OOP",
+        "Object-Oriented Programming (OOP)",
         "Clean Architecture",
         "State Management",
         "RESTful APIs",
-        "QA Testing",
         "Code Review",
+        "QA Testing",
         "UI/UX Optimization"
       ]
     },
     {
       "id": "databases-backend",
-      "title": "Databases & Backend Platforms",
+      "title": "Databases & Backend Services",
       "skills": [
         "SQL",
         "SQLite",
         "Oracle Database",
         "Microsoft SQL Server",
         "Firebase",
-        "Supabase",
-        "HR Systems"
+        "Supabase"
       ]
     },
     {
       "id": "cicd-observability",
-      "title": "CI/CD, Monitoring & Analytics",
+      "title": "CI/CD, Deployment & Monitoring",
       "skills": [
         "CI/CD",
         "GitHub Actions",
         "Codemagic",
         "Sentry",
         "Google Analytics",
-        "DataDog"
+        "Datadog"
       ]
     },
     {
       "id": "dev-tools",
-      "title": "Developer Tools",
+      "title": "Development Tools",
       "skills": [
         "Git",
         "GitHub",
-        "VS Code",
+        "Visual Studio Code",
         "Android Studio",
         "Postman",
         "Figma"
@@ -182,22 +194,22 @@ abstract final class PortfolioDataRaw {
     },
     {
       "id": "ai-engineering",
-      "title": "AI & Agentic Engineering",
+      "title": "AI & Agentic Development",
       "skills": [
+        "AI Agents",
+        "Prompt Engineering",
+        "Workflow Automation",
+        "Agent Architecture",
+        "Multi-Agent Systems",
+        "Workflow Orchestration",
+        "MCP",
+        "Skills",
+        "Rules",
         "Antigravity",
         "Gemini",
         "ChatGPT",
         "Claude",
-        "OpenCode",
-        "Skills",
-        "Rules",
-        "MCP",
-        "AI Agents",
-        "Prompt Engineering",
-        "Workflow Automation",
-        "AI Agent Architecture",
-        "Multi-Agent Systems",
-        "Workflow Orchestration"
+        "OpenCode"
       ]
     },
     {
@@ -206,10 +218,10 @@ abstract final class PortfolioDataRaw {
       "skills": [
         "Technical Support",
         "Software Deployment",
-        "Environment Setup",
+        "Environment Configuration",
         "Troubleshooting",
         "Incident Management",
-        "OS Configuration",
+        "Windows Administration",
         "LAN & IP Networking",
         "Biometric Systems Setup"
       ]
@@ -233,10 +245,12 @@ abstract final class PortfolioDataRaw {
     },
     {
       "id": "business-product",
-      "title": "Business, Product & Domain",
+      "title": "Business & Technical Solutions",
       "skills": [
-        "Product Management",
         "Business Requirements Analysis",
+        "Product Management",
+        "Software Implementation",
+        "Customer Support",
         "Technical Reporting",
         "Accounting Fundamentals",
         "SEO"
@@ -394,8 +408,8 @@ abstract final class PortfolioDataRaw {
 
   static const String arJson = r'''{
   "name": "أحمد قرينون",
-  "title": "مهندس برمجيات | مطور تطبيقات موبايل وويب | أخصائي دعم فني وخدمة عملاء",
-  "bio": "مهندس برمجيات متخصص في بناء تطبيقات الموبايل والويب القابلة للتوسع باستخدام إطار عمل Flutter وتقنيات الويب (HTML, CSS, JavaScript, WordPress) مع التوسع نحو Vue و React، وإعداد مسارات النشر والتكامل المستمر (CI/CD) والإطلاق على متجري Google Play و Apple App Store وخوادم الاستضافة. كما أعمل كأخصائي دعم فني وخدمة عملاء؛ لفهم احتياجاتهم، ونشر الأنظمة المحاسبية والموارد البشرية، وحل مشكلاتهم بكفاءة لضمان رضاهم الكامل.",
+  "title": "مهندس برمجيات | تطوير الموبايل والويب | الحلول التقنية",
+  "bio": "مهندس برمجيات ومطور تطبيقات موبايل وويب، أمتلك خبرة في بناء التطبيقات باستخدام Flutter وتقنيات الويب، بما في ذلك Vue 3 وWordPress، إلى جانب إعداد مسارات CI/CD وإدارة عمليات النشر والإطلاق. كما أمتلك خبرة في الدعم الفني وتنفيذ الأنظمة البرمجية، وتحليل احتياجات العملاء وتقديم الحلول التقنية المناسبة لأعمالهم.",
   "socialLinks": [
     {
       "label": "لينكد إن",
@@ -443,14 +457,26 @@ abstract final class PortfolioDataRaw {
       "company": "العربية سوفت للأنظمة والحلول التقنية",
       "positions": [
         {
-          "role": "أخصائي دعم فني وخدمة عملاء",
-          "period": "مارس 2024 – نوفمبر 2026",
+          "role": "أخصائي دعم فني وحلول عملاء",
+          "period": "نوفمبر 2024 – نوفمبر 2026",
+          "employmentType": "دوام جزئي · عمل عن بُعد",
+          "achievements": [
+            "الاستمرار في تقديم الدعم الفني وخدمة العملاء عن بُعد للعملاء الحاليين.",
+            "متابعة استفسارات العملاء والمشكلات التقنية، والمساهمة في حل المشاكل والحفاظ على استمرارية الخدمة.",
+            "مساعدة العملاء في استخدام الأنظمة وتقديم الإرشاد والتوجيه عند الحاجة.",
+            "التنسيق مع الفرق الداخلية لمعالجة المشكلات التقنية العالقة وتلبية متطلبات العملاء."
+          ]
+        },
+        {
+          "role": "أخصائي دعم فني وحلول عملاء",
+          "period": "مارس 2024 – أكتوبر 2024",
           "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
-            "فهم نماذج أعمال العملاء ومواءمة الأنظمة المحاسبية لتلبية احتياجاتهم التشغيلية، وتثبيت منتجات الشركة وتهيئة بيئات التشغيل وقواعد البيانات اللازمة على أجهزتهم.",
-            "تقديم الدعم الفني الشامل عن بُعد وميدانياً ومعالجة استفسارات العملاء وحل المشكلات والتحديات التقنية بشكل احترافي لضمان استمرارية الأعمال دون انقطاع.",
-            "مساندة الفريق خلال فترات ضغط العمل وذروة الطلب، وتوفير التغطية البديلة أثناء غياب الموظفين لضمان الحفاظ على جودة ومستوى الخدمة.",
-            "التنسيق المستمر مع الأقسام الداخلية ورفع تقارير دورية حول حالة العملاء والمشكلات القائمة؛ لتسريع الحلول، رفع رضا العملاء، ودعم نمو الإيرادات."
+            "تحليل متطلبات أعمال العملاء والتحديات التشغيلية لتحديد حلول الأنظمة المحاسبية المناسبة.",
+            "شرح إمكانيات المنتج واستعراض كيفية معالجة النظام لاحتياجات أعمال العملاء، ودعم أنشطة ما قبل البيع.",
+            "تهيئة وتخصيص الأنظمة المحاسبية بما يتوافق مع أنشطة العملاء التجارية ومتطلباتهم التشغيلية.",
+            "تنفيذ عمليات نشر البرمجيات، وإعداد بيئات التشغيل، وتكوين قواعد البيانات، وحل الأعطال التقنية.",
+            "تقديم الإرشاد للعملاء والتدريب عند الحاجة لدعم التبني الفعّال للنظام."
           ]
         }
       ]
@@ -501,19 +527,19 @@ abstract final class PortfolioDataRaw {
   "skillCategories": [
     {
       "id": "mobile-web",
-      "title": "تطوير الجوال والويب"
+      "title": "تطوير تطبيقات الموبايل والويب"
     },
     {
       "id": "engineering-quality",
-      "title": "هندسة البرمجيات وضمان الجودة"
+      "title": "هندسة البرمجيات"
     },
     {
       "id": "databases-backend",
-      "title": "قواعد البيانات والمنصات الخلفية"
+      "title": "قواعد البيانات والخدمات الخلفية"
     },
     {
       "id": "cicd-observability",
-      "title": "الأتمتة والمراقبة والتحليلات"
+      "title": "التكامل المستمر والنشر والمراقبة"
     },
     {
       "id": "dev-tools",
@@ -521,7 +547,7 @@ abstract final class PortfolioDataRaw {
     },
     {
       "id": "ai-engineering",
-      "title": "الذكاء الاصطناعي والوكلاء الذكيون"
+      "title": "الذكاء الاصطناعي وتطوير الوكلاء"
     },
     {
       "id": "it-support-infra",
@@ -533,7 +559,7 @@ abstract final class PortfolioDataRaw {
     },
     {
       "id": "business-product",
-      "title": "الأعمال وإدارة المنتجات"
+      "title": "الحلول التقنية والأعمال"
     }
   ],
   "projects": [
