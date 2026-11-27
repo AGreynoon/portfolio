@@ -5,8 +5,8 @@ import 'dart:convert';
 abstract final class PortfolioDataRaw {
   static const String enJson = r'''{
   "name": "Ahmed Greynoon",
-  "title": "Software Development · IT Support · Customer Experience",
-  "bio": "Versatile Software Developer and Technical Support Specialist bridging mobile and web engineering (Flutter, Dart, WordPress, CI/CD) with hands-on IT infrastructure, ERP/accounting system deployment, and customer-centric technical support. Proven track record delivering reliable software products, resolving complex operational issues, and elevating end-to-end customer experiences.",
+  "title": "Software Engineer | Mobile & Web Development | Technical & Customer Support Specialist",
+  "bio": "Software Engineer building scalable mobile and web applications with the Flutter framework alongside web technologies (HTML, CSS, JavaScript, WordPress), while expanding into Vue and React—with hands-on experience setting up CI/CD pipelines and deploying to Google Play, Apple App Store, and web hosting platforms. Also an experienced Technical & Customer Support Specialist—understanding client needs, deploying accounting and HR systems, resolving complex issues, and serving customers to ensure lasting satisfaction.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -99,7 +99,7 @@ abstract final class PortfolioDataRaw {
           "employmentType": "Full-Time · On-site",
           "achievements": [
             "Delivered end-to-end desktop support for client workstations, handling Windows OS installations, driver configurations, and endpoint antivirus deployment.",
-            "Deployed and configured Odoo ERP HR modules, establishing static IP addressing and LAN connectivity between client terminals and the central server.",
+            "Deployed and configured HR systems, establishing static IP addressing and LAN connectivity between client terminals and the central server.",
             "Installed and configured biometric attendance hardware, onboarding employee records and integrating devices with HR tracking systems."
           ]
         }
@@ -153,7 +153,7 @@ abstract final class PortfolioDataRaw {
         "Microsoft SQL Server",
         "Firebase",
         "Supabase",
-        "Odoo ERP"
+        "HR Systems"
       ]
     },
     {
@@ -394,8 +394,8 @@ abstract final class PortfolioDataRaw {
 
   static const String arJson = r'''{
   "name": "أحمد قرينون",
-  "title": "تطوير البرمجيات · الدعم الفني · تجربة العملاء",
-  "bio": "مطور برمجيات وأخصائي دعم فني متعدد المهارات، يجمع بين هندسة تطبيقات الجوال والويب (Flutter و Dart و WordPress و CI/CD) والخبرة العملية في البنية التحتية لتقنية المعلومات، وتهيئة أنظمة المحاسبة وتخطيط الموارد (ERP)، والدعم الفني المتمحور حول العملاء. أمتلك سجلاً حافلاً في تسليم منتجات برمجية موثوقة، وحل المشكلات التشغيلية المعقدة، والارتقاء بتجربة العملاء من البداية إلى النهاية.",
+  "title": "مهندس برمجيات | مطور تطبيقات موبايل وويب | أخصائي دعم فني وخدمة عملاء",
+  "bio": "مهندس برمجيات متخصص في بناء تطبيقات الموبايل والويب القابلة للتوسع باستخدام إطار عمل Flutter وتقنيات الويب (HTML, CSS, JavaScript, WordPress) مع التوسع نحو Vue و React، وإعداد مسارات النشر والتكامل المستمر (CI/CD) والإطلاق على متجري Google Play و Apple App Store وخوادم الاستضافة. كما أعمل كأخصائي دعم فني وخدمة عملاء؛ لفهم احتياجاتهم، ونشر الأنظمة المحاسبية والموارد البشرية، وحل مشكلاتهم بكفاءة لضمان رضاهم الكامل.",
   "socialLinks": [
     {
       "label": "لينكد إن",
@@ -482,7 +482,7 @@ abstract final class PortfolioDataRaw {
           "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
             "تقديم دعم فني شامل لأجهزة سطح المكتب الخاصة بالعملاء بما في ذلك تثبيت أنظمة التشغيل وإعداد التعريفات ونشر برامج مكافحة الفيروسات.",
-            "تهيئة نظام موارد بشرية (Odoo ERP)، وإعداد عناوين IP لربط أجهزة العملاء بالخادم الرئيسي عبر الشبكة المحلية.",
+            "تهيئة أنظمة الموارد البشرية، وإعداد عناوين IP لربط أجهزة العملاء بالخادم الرئيسي عبر الشبكة المحلية.",
             "إعداد وتجهيز أجهزة البصمة مع إدخال وتهيئة بيانات الشركة وموظفيها وربط أنظمة الحضور والانصراف البيومترية (البصمة) لدعم عمليات الموارد البشرية."
           ]
         }
