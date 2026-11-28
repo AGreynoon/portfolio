@@ -1,7 +1,7 @@
 {
   "name": "Ahmed Greynoon",
   "title": "Software Engineer | Mobile & Web Development | Technical Solutions",
-  "bio": "Software Engineer and Mobile & Web Developer with experience building applications using Flutter and web technologies, including Vue 3 and WordPress. Skilled in CI/CD automation and application deployment, with additional experience in technical support, software implementation, business requirements analysis, and delivering practical technology solutions to meet client needs.",
+  "bio": "Software Engineer and Mobile & Web Developer experienced in building applications with Flutter and modern web technologies. Skilled in scalable software architecture, CI/CD automation, and application deployment, with additional experience in software implementation, technical support, and translating business requirements into practical technology solutions.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -130,9 +130,9 @@
         "Flutter",
         "Dart",
         "Vue 3",
+        "JavaScript",
         "HTML5",
         "CSS3",
-        "JavaScript",
         "WordPress",
         "Responsive Design",
         "UI Animations"
@@ -164,12 +164,13 @@
       ]
     },
     {
-      "id": "cicd-observability",
-      "title": "CI/CD, Deployment & Monitoring",
+      "id": "devops-cicd-monitoring",
+      "title": "DevOps, CI/CD & Monitoring",
       "skills": [
         "CI/CD",
         "GitHub Actions",
         "Codemagic",
+        "Application Deployment",
         "Sentry",
         "Google Analytics",
         "Datadog"
@@ -188,8 +189,8 @@
       ]
     },
     {
-      "id": "ai-engineering",
-      "title": "AI & Agentic Development",
+      "id": "ai-agentic-engineering",
+      "title": "AI & Agentic Engineering",
       "skills": [
         "AI Agents",
         "Prompt Engineering",
@@ -197,14 +198,20 @@
         "Agent Architecture",
         "Multi-Agent Systems",
         "Workflow Orchestration",
-        "MCP",
-        "Skills",
-        "Rules",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    {
+      "id": "ai-tools-ecosystem",
+      "title": "AI Tools & Ecosystem",
+      "skills": [
         "Antigravity",
         "Gemini",
         "ChatGPT",
         "Claude",
-        "OpenCode"
+        "OpenCode",
+        "Agent Skills",
+        "Rules"
       ]
     },
     {
@@ -212,7 +219,7 @@
       "title": "IT Support & Infrastructure",
       "skills": [
         "Technical Support",
-        "Software Deployment",
+        "Software Implementation",
         "Environment Configuration",
         "Troubleshooting",
         "Incident Management",
@@ -222,8 +229,22 @@
       ]
     },
     {
-      "id": "tech-support-tools",
-      "title": "Technical Support Tools",
+      "id": "business-customer-solutions",
+      "title": "Business & Customer Solutions",
+      "skills": [
+        "Business Requirements Analysis",
+        "Product Demonstration",
+        "Pre-Sales Support",
+        "Customer Relationship Management (CRM)",
+        "Customer Support",
+        "Technical Reporting",
+        "Accounting Fundamentals",
+        "Product Management"
+      ]
+    },
+    {
+      "id": "support-admin-tools",
+      "title": "Support & Administration Tools",
       "skills": [
         "AnyDesk",
         "TeamViewer",
@@ -236,19 +257,6 @@
         "Windows Event Viewer",
         "SQL Server Management Studio (SSMS)",
         "Oracle SQL Developer"
-      ]
-    },
-    {
-      "id": "business-product",
-      "title": "Business & Technical Solutions",
-      "skills": [
-        "Business Requirements Analysis",
-        "Product Management",
-        "Software Implementation",
-        "Customer Support",
-        "Technical Reporting",
-        "Accounting Fundamentals",
-        "SEO"
       ]
     }
   ],

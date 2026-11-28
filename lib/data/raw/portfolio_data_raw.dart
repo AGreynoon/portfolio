@@ -135,9 +135,9 @@ abstract final class PortfolioDataRaw {
         "Flutter",
         "Dart",
         "Vue 3",
+        "JavaScript",
         "HTML5",
         "CSS3",
-        "JavaScript",
         "WordPress",
         "Responsive Design",
         "UI Animations"
@@ -169,12 +169,13 @@ abstract final class PortfolioDataRaw {
       ]
     },
     {
-      "id": "cicd-observability",
-      "title": "CI/CD, Deployment & Monitoring",
+      "id": "devops-cicd-monitoring",
+      "title": "DevOps, CI/CD & Monitoring",
       "skills": [
         "CI/CD",
         "GitHub Actions",
         "Codemagic",
+        "Application Deployment",
         "Sentry",
         "Google Analytics",
         "Datadog"
@@ -193,8 +194,8 @@ abstract final class PortfolioDataRaw {
       ]
     },
     {
-      "id": "ai-engineering",
-      "title": "AI & Agentic Development",
+      "id": "ai-agentic-engineering",
+      "title": "AI & Agentic Engineering",
       "skills": [
         "AI Agents",
         "Prompt Engineering",
@@ -202,14 +203,20 @@ abstract final class PortfolioDataRaw {
         "Agent Architecture",
         "Multi-Agent Systems",
         "Workflow Orchestration",
-        "MCP",
-        "Skills",
-        "Rules",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    {
+      "id": "ai-tools-ecosystem",
+      "title": "AI Tools & Ecosystem",
+      "skills": [
         "Antigravity",
         "Gemini",
         "ChatGPT",
         "Claude",
-        "OpenCode"
+        "OpenCode",
+        "Agent Skills",
+        "Rules"
       ]
     },
     {
@@ -217,7 +224,7 @@ abstract final class PortfolioDataRaw {
       "title": "IT Support & Infrastructure",
       "skills": [
         "Technical Support",
-        "Software Deployment",
+        "Software Implementation",
         "Environment Configuration",
         "Troubleshooting",
         "Incident Management",
@@ -227,8 +234,22 @@ abstract final class PortfolioDataRaw {
       ]
     },
     {
-      "id": "tech-support-tools",
-      "title": "Technical Support Tools",
+      "id": "business-customer-solutions",
+      "title": "Business & Customer Solutions",
+      "skills": [
+        "Business Requirements Analysis",
+        "Product Demonstration",
+        "Pre-Sales Support",
+        "Customer Relationship Management (CRM)",
+        "Customer Support",
+        "Technical Reporting",
+        "Accounting Fundamentals",
+        "Product Management"
+      ]
+    },
+    {
+      "id": "support-admin-tools",
+      "title": "Support & Administration Tools",
       "skills": [
         "AnyDesk",
         "TeamViewer",
@@ -241,19 +262,6 @@ abstract final class PortfolioDataRaw {
         "Windows Event Viewer",
         "SQL Server Management Studio (SSMS)",
         "Oracle SQL Developer"
-      ]
-    },
-    {
-      "id": "business-product",
-      "title": "Business & Technical Solutions",
-      "skills": [
-        "Business Requirements Analysis",
-        "Product Management",
-        "Software Implementation",
-        "Customer Support",
-        "Technical Reporting",
-        "Accounting Fundamentals",
-        "SEO"
       ]
     }
   ],
@@ -538,28 +546,32 @@ abstract final class PortfolioDataRaw {
       "title": "قواعد البيانات والخدمات الخلفية"
     },
     {
-      "id": "cicd-observability",
-      "title": "التكامل المستمر والنشر والمراقبة"
+      "id": "devops-cicd-monitoring",
+      "title": "العمليات والتكامل المستمر والمراقبة"
     },
     {
       "id": "dev-tools",
       "title": "أدوات التطوير"
     },
     {
-      "id": "ai-engineering",
-      "title": "الذكاء الاصطناعي وتطوير الوكلاء"
+      "id": "ai-agentic-engineering",
+      "title": "هندسة الذكاء الاصطناعي والوكلاء"
+    },
+    {
+      "id": "ai-tools-ecosystem",
+      "title": "أدوات ومنظومة الذكاء الاصطناعي"
     },
     {
       "id": "it-support-infra",
       "title": "الدعم الفني والبنية التحتية"
     },
     {
-      "id": "tech-support-tools",
-      "title": "أدوات الدعم الفني"
+      "id": "business-customer-solutions",
+      "title": "حلول الأعمال والعملاء"
     },
     {
-      "id": "business-product",
-      "title": "الحلول التقنية والأعمال"
+      "id": "support-admin-tools",
+      "title": "أدوات الدعم الفني والإدارة"
     }
   ],
   "projects": [
