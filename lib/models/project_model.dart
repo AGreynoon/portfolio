@@ -5,7 +5,6 @@ class ProjectModel {
   final LocalizedTextModel title;
   final LocalizedTextModel tagline;
   final LocalizedTextModel shortDescription;
-  final LocalizedTextModel? myRole;
   final List<LocalizedTextModel> roleContributions;
   final String? coverImage;
   final String? logo;
@@ -23,7 +22,6 @@ class ProjectModel {
     required this.title,
     required this.tagline,
     required this.shortDescription,
-    this.myRole,
     this.roleContributions = const [],
     this.coverImage,
     this.logo,

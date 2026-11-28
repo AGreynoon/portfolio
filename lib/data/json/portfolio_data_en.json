@@ -40,12 +40,12 @@
           "period": "November 2024 – Present",
           "employmentType": "Full-Time · Hybrid",
           "achievements": [
-            "Architected and built a mobile application from the ground up using Flutter, while continuously shipping new features and resolving bugs across existing codebases.",
-            "Automated CI/CD pipelines with Codemagic and GitHub Actions for staging and production environments, streamlining deployments to both the Apple App Store and Google Play Store.",
-            "Partnered with Product Managers, UI/UX Designers, Backend Engineers, and QA teams to integrate features seamlessly and deliver reliable, production-grade software.",
-            "Evaluated client requirements and product concepts, providing technical feasibility assessments and strategic recommendations early in the development cycle.",
-            "Executed rigorous pre-QA feature validation and led post-launch technical support to maintain long-term application stability and user satisfaction.",
-            "Managed and prioritized sprint deliverables consistently, ensuring on-time execution across critical project milestones."
+            "Develop mobile applications using Flutter, contributing to feature development, existing product enhancements, and building new applications from scratch.",
+            "Take ownership of mobile application architecture, technical decisions, and technology selection to ensure maintainable and scalable codebases.",
+            "Lead mobile development activities, including technical planning, task distribution, implementation oversight, and code reviews.",
+            "Integrate backend services and application features using REST APIs and Firebase, including real-time location tracking solutions with Google Maps.",
+            "Establish CI/CD pipelines using Codemagic and manage application build, release, and deployment processes for the Apple App Store and Google Play Store.",
+            "Contribute to production applications with active user bases and deliver project milestones within defined timelines, including completing one project a month ahead of schedule."
           ]
         }
       ]
@@ -264,15 +264,15 @@
     {
       "id": "time-of-necessity",
       "title": "Time of Necessity",
-      "tagline": "Fleet emergency breakdown service connecting heavy vehicle drivers with roadside mechanics.",
-      "shortDescription": "A mission-critical roadside assistance platform engineered for heavy vehicles. Features real-time GPS dispatch, offline request caching, and automated Codemagic CI/CD deployment pipelines.",
-      "myRole": "Led the mobile engineering of the roadside assistance platform from foundational architecture to store deployment.",
+      "tagline": "Digital platform connecting land transport fleets with specialized heavy vehicle workshops and mechanics.",
+      "shortDescription": "A bilingual platform centralizing routine maintenance and emergency services for heavy vehicle fleets to minimize downtime. Manages the full service lifecycle with fleet management, real-time tracking, mechanic quotes, parts and towing requests, PIN-verified delivery, expense analytics, secure in-app payments, and integrated support.",
       "roleContributions": [
-        "Architected and built the application using Flutter, Riverpod, and Clean Architecture principles for high maintainability.",
-        "Integrated Google Maps API and live location tracking for real-time driver-to-mechanic dispatching.",
-        "Engineered offline-first caching and automatic sync to handle connectivity drops in remote transit corridors.",
-        "Automated build and release pipelines with Codemagic CI/CD, managing deployments to Google Play and Apple App Store.",
-        "Integrated Firebase, Sentry, and Microsoft Clarity for real-time crash monitoring and UX telemetry."
+        "Architected and developed the mobile application from scratch using Flutter, independently leading technical decisions, selecting project architecture, libraries, and implementation approaches to establish a scalable and maintainable codebase.",
+        "Led the mobile development team, taking responsibility for technical planning, task distribution, implementation oversight, code reviews, and technical decision-making after an additional mobile developer joined the project.",
+        "Designed and implemented real-time truck tracking using Google Maps and Firebase, enabling customers to monitor service trucks approaching their location and follow vehicle transportation to the requested destination.",
+        "Tackled complex real-time location tracking and map integration challenges to provide customers with live visibility throughout service execution.",
+        "Established CI/CD pipelines using Codemagic and configured release workflows for both the Apple App Store and Google Play Store.",
+        "Successfully launched the mobile application on both stores and delivered the project within 7 months, one month ahead of its original 8-month delivery timeline."
       ],
       "logo": "images/project_images/time_of_necessity/logo.png",
       "screenshots": [
@@ -284,6 +284,8 @@
       "tags": [
         "Flutter",
         "Riverpod",
+        "http",
+        "GoRouter",
         "Google Maps Services",
         "Firebase",
         "Sentry",
@@ -302,14 +304,16 @@
     {
       "id": "tahara",
       "title": "Tahara",
-      "tagline": "Premium health and wellness e-commerce application integrated with the Salla merchant ecosystem.",
-      "shortDescription": "Comprehensive e-commerce application built on Salla REST APIs, featuring high-speed product catalog browsing, robust cart state management, and user behavior analytics tracking.",
-      "myRole": "Built and scaled core e-commerce modules and third-party integrations with the Salla merchant platform.",
+      "tagline": "Privacy-first digital platform supporting women's health across menstrual cycles, pregnancy stages, and medical guidance.",
+      "shortDescription": "A privacy-focused digital platform supporting women's health through menstrual cycle tracking and week-by-week pregnancy follow-up. Features symptom logging, personalized predictions and reminders, interactive calendars and analysis reports, live specialist medical talks, awareness blogs, and full user control over personal data.",
       "roleContributions": [
-        "Integrated Salla REST APIs for smooth product catalog browsing, search indexing, and real-time stock updates.",
-        "Implemented robust shopping cart and checkout state management with fast, reliable local synchronization.",
-        "Integrated Sentry and Microsoft Clarity to track user friction, resolve crash reports, and optimize conversion flows.",
-        "Maintained Codemagic CI/CD workflows for seamless continuous delivery to Apple App Store and Google Play."
+        "Contributed to the development and evolution of an established mobile application with approximately 500,000 users, delivering major features and improvements as part of the development team.",
+        "Integrated the existing Salla-based e-commerce store into the mobile application, designing and implementing the shopping cart and connecting it to backend services through REST APIs using Dio/http.",
+        "Successfully delivered the in-app shopping experience within one month, ahead of Ramadan 2025.",
+        "Implemented key features, including contextual educational pop-up messages across menstrual and pregnancy calendars, pregnancy editing and completion functionality, and menstrual calendar improvements.",
+        "Redesigned the user profile and settings interfaces and implemented an in-app account deletion request feature.",
+        "Developed the application's articles, podcasts, and video content section as part of a major product enhancement phase.",
+        "Prepared testing and production builds and managed application releases to the Apple App Store and Google Play Store."
       ],
       "logo": "images/project_images/tahara/logo.png",
       "screenshots": [
@@ -346,7 +350,6 @@
       "title": "Nasha",
       "tagline": "Book quote extraction, categorization, and organizer utility with on-device OCR.",
       "shortDescription": "An offline-first reading companion app that extracts text from physical book pages using on-device machine learning OCR, providing structured note-taking and instant tag indexing.",
-      "myRole": "Sole creator and developer responsible for concept, UI/UX design, architecture, and complete implementation.",
       "roleContributions": [
         "Implemented on-device machine learning OCR using Google ML Kit to extract text from physical book photos without internet.",
         "Designed an offline-first SQLite database schema supporting full-text search, custom tags, and categorized quotes.",
@@ -376,7 +379,6 @@
       "title": "All Recipes",
       "tagline": "Feature-rich culinary browsing and step-by-step cooking companion application.",
       "shortDescription": "A modern recipe discovery and culinary guide application built with Flutter, Riverpod, and Clean Architecture. Features categorized recipe exploration, detailed ingredient breakdowns, step-by-step cooking directions, nutritional analytics, and instant multi-language switching.",
-      "myRole": "Mobile Application Engineer responsible for architectural engineering, reactive state management, REST API integration, and localization.",
       "roleContributions": [
         "Architected modular feature-first Clean Architecture separating presentation, domain, and data layers.",
         "Engineered reactive state management with Riverpod (annotations & generators) for recipe feeds, categories, and bookmarks.",

@@ -212,23 +212,18 @@ class ProjectDetailPage extends StatelessComponent {
           ]),
         ]),
 
-        // My Role Section
-        if (project.myRole != null || project.roleContributions.isNotEmpty)
+        // Key Contributions Section
+        if (project.roleContributions.isNotEmpty)
           div(classes: 'detail-section', [
             h2(classes: 'detail-section-title', [
-              .text(strings.detail.myRole),
+              .text(strings.detail.keyContributions),
             ]),
-            if (project.myRole != null)
-              p(classes: 'detail-section-text', [
-                .text(project.myRole!.get(locale)),
-              ]),
-            if (project.roleContributions.isNotEmpty)
-              ul(classes: 'detail-role-list', [
-                for (final item in project.roleContributions)
-                  li([
-                    .text(item.get(locale)),
-                  ]),
-              ]),
+            ul(classes: 'detail-role-list', [
+              for (final item in project.roleContributions)
+                li([
+                  .text(item.get(locale)),
+                ]),
+            ]),
           ]),
 
         // Tech Stack Cloud (Tags)

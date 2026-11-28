@@ -71,7 +71,6 @@ class DetailStringsModel {
   final String projectNotFound;
   final String projectNotFoundDesc;
   final String aboutProject;
-  final String myRole;
   final String keyContributions;
   final String screenshotGallery;
   final String clickToEnlarge;
@@ -85,7 +84,6 @@ class DetailStringsModel {
     required this.projectNotFound,
     required this.projectNotFoundDesc,
     required this.aboutProject,
-    required this.myRole,
     required this.keyContributions,
     required this.screenshotGallery,
     required this.clickToEnlarge,
@@ -100,7 +98,6 @@ class DetailStringsModel {
     projectNotFound: json['projectNotFound'] as String? ?? 'Project Not Found',
     projectNotFoundDesc: json['projectNotFoundDesc'] as String? ?? '',
     aboutProject: json['aboutProject'] as String? ?? 'About the Project',
-    myRole: json['myRole'] as String? ?? 'My Role',
     keyContributions: json['keyContributions'] as String? ?? 'Key Contributions',
     screenshotGallery: json['screenshotGallery'] as String? ?? 'Screenshot Gallery',
     clickToEnlarge: json['clickToEnlarge'] as String? ?? '(click to enlarge)',

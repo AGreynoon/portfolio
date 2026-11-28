@@ -6,7 +6,7 @@ abstract final class PortfolioDataRaw {
   static const String enJson = r'''{
   "name": "Ahmed Greynoon",
   "title": "Software Engineer | Mobile & Web Development | Technical Solutions",
-  "bio": "Software Engineer and Mobile & Web Developer with experience building applications using Flutter and web technologies, including Vue 3 and WordPress. Skilled in CI/CD automation and application deployment, with additional experience in technical support, software implementation, business requirements analysis, and delivering practical technology solutions to meet client needs.",
+  "bio": "Software Engineer and Mobile & Web Developer experienced in building applications with Flutter and modern web technologies. Skilled in scalable software architecture, CI/CD automation, and application deployment, with additional experience in software implementation, technical support, and translating business requirements into practical technology solutions.",
   "avatarUrl": "images/profile.jpg",
   "socialLinks": [
     {
@@ -45,12 +45,12 @@ abstract final class PortfolioDataRaw {
           "period": "November 2024 – Present",
           "employmentType": "Full-Time · Hybrid",
           "achievements": [
-            "Architected and built a mobile application from the ground up using Flutter, while continuously shipping new features and resolving bugs across existing codebases.",
-            "Automated CI/CD pipelines with Codemagic and GitHub Actions for staging and production environments, streamlining deployments to both the Apple App Store and Google Play Store.",
-            "Partnered with Product Managers, UI/UX Designers, Backend Engineers, and QA teams to integrate features seamlessly and deliver reliable, production-grade software.",
-            "Evaluated client requirements and product concepts, providing technical feasibility assessments and strategic recommendations early in the development cycle.",
-            "Executed rigorous pre-QA feature validation and led post-launch technical support to maintain long-term application stability and user satisfaction.",
-            "Managed and prioritized sprint deliverables consistently, ensuring on-time execution across critical project milestones."
+            "Develop mobile applications using Flutter, contributing to feature development, existing product enhancements, and building new applications from scratch.",
+            "Take ownership of mobile application architecture, technical decisions, and technology selection to ensure maintainable and scalable codebases.",
+            "Lead mobile development activities, including technical planning, task distribution, implementation oversight, and code reviews.",
+            "Integrate backend services and application features using REST APIs and Firebase, including real-time location tracking solutions with Google Maps.",
+            "Establish CI/CD pipelines using Codemagic and manage application build, release, and deployment processes for the Apple App Store and Google Play Store.",
+            "Contribute to production applications with active user bases and deliver project milestones within defined timelines, including completing one project a month ahead of schedule."
           ]
         }
       ]
@@ -75,9 +75,9 @@ abstract final class PortfolioDataRaw {
           "period": "March 2024 – October 2024",
           "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Analyzed clients' business requirements and operational challenges to identify suitable accounting software solutions.",
+            "Analyzed clients' business requirements and operational challenges to identify suitable accounting and HR software solutions.",
             "Explained product capabilities and demonstrated how the system could address clients' business needs, supporting pre-sales activities.",
-            "Configured and customized accounting systems according to clients' business activities and operational requirements.",
+            "Configured and customized accounting and HR systems according to clients' business activities and operational requirements.",
             "Handled software deployment, environment setup, database configuration, and technical troubleshooting.",
             "Provided customer guidance and occasional training to support effective system adoption."
           ]
@@ -269,15 +269,15 @@ abstract final class PortfolioDataRaw {
     {
       "id": "time-of-necessity",
       "title": "Time of Necessity",
-      "tagline": "Fleet emergency breakdown service connecting heavy vehicle drivers with roadside mechanics.",
-      "shortDescription": "A mission-critical roadside assistance platform engineered for heavy vehicles. Features real-time GPS dispatch, offline request caching, and automated Codemagic CI/CD deployment pipelines.",
-      "myRole": "Led the mobile engineering of the roadside assistance platform from foundational architecture to store deployment.",
+      "tagline": "Digital platform connecting land transport fleets with specialized heavy vehicle workshops and mechanics.",
+      "shortDescription": "A bilingual platform centralizing routine maintenance and emergency services for heavy vehicle fleets to minimize downtime. Manages the full service lifecycle with fleet management, real-time tracking, mechanic quotes, parts and towing requests, PIN-verified delivery, expense analytics, secure in-app payments, and integrated support.",
       "roleContributions": [
-        "Architected and built the application using Flutter, Riverpod, and Clean Architecture principles for high maintainability.",
-        "Integrated Google Maps API and live location tracking for real-time driver-to-mechanic dispatching.",
-        "Engineered offline-first caching and automatic sync to handle connectivity drops in remote transit corridors.",
-        "Automated build and release pipelines with Codemagic CI/CD, managing deployments to Google Play and Apple App Store.",
-        "Integrated Firebase, Sentry, and Microsoft Clarity for real-time crash monitoring and UX telemetry."
+        "Architected and developed the mobile application from scratch using Flutter, independently leading technical decisions, selecting project architecture, libraries, and implementation approaches to establish a scalable and maintainable codebase.",
+        "Led the mobile development team, taking responsibility for technical planning, task distribution, implementation oversight, code reviews, and technical decision-making after an additional mobile developer joined the project.",
+        "Designed and implemented real-time truck tracking using Google Maps and Firebase, enabling customers to monitor service trucks approaching their location and follow vehicle transportation to the requested destination.",
+        "Tackled complex real-time location tracking and map integration challenges to provide customers with live visibility throughout service execution.",
+        "Established CI/CD pipelines using Codemagic and configured release workflows for both the Apple App Store and Google Play Store.",
+        "Successfully launched the mobile application on both stores and delivered the project within 7 months, one month ahead of its original 8-month delivery timeline."
       ],
       "logo": "images/project_images/time_of_necessity/logo.png",
       "screenshots": [
@@ -289,6 +289,8 @@ abstract final class PortfolioDataRaw {
       "tags": [
         "Flutter",
         "Riverpod",
+        "http",
+        "GoRouter",
         "Google Maps Services",
         "Firebase",
         "Sentry",
@@ -307,14 +309,16 @@ abstract final class PortfolioDataRaw {
     {
       "id": "tahara",
       "title": "Tahara",
-      "tagline": "Premium health and wellness e-commerce application integrated with the Salla merchant ecosystem.",
-      "shortDescription": "Comprehensive e-commerce application built on Salla REST APIs, featuring high-speed product catalog browsing, robust cart state management, and user behavior analytics tracking.",
-      "myRole": "Built and scaled core e-commerce modules and third-party integrations with the Salla merchant platform.",
+      "tagline": "Privacy-first digital platform supporting women's health across menstrual cycles, pregnancy stages, and medical guidance.",
+      "shortDescription": "A privacy-focused digital platform supporting women's health through menstrual cycle tracking and week-by-week pregnancy follow-up. Features symptom logging, personalized predictions and reminders, interactive calendars and analysis reports, live specialist medical talks, awareness blogs, and full user control over personal data.",
       "roleContributions": [
-        "Integrated Salla REST APIs for smooth product catalog browsing, search indexing, and real-time stock updates.",
-        "Implemented robust shopping cart and checkout state management with fast, reliable local synchronization.",
-        "Integrated Sentry and Microsoft Clarity to track user friction, resolve crash reports, and optimize conversion flows.",
-        "Maintained Codemagic CI/CD workflows for seamless continuous delivery to Apple App Store and Google Play."
+        "Contributed to the development and evolution of an established mobile application with approximately 500,000 users, delivering major features and improvements as part of the development team.",
+        "Integrated the existing Salla-based e-commerce store into the mobile application, designing and implementing the shopping cart and connecting it to backend services through REST APIs using Dio/http.",
+        "Successfully delivered the in-app shopping experience within one month, ahead of Ramadan 2025.",
+        "Implemented key features, including contextual educational pop-up messages across menstrual and pregnancy calendars, pregnancy editing and completion functionality, and menstrual calendar improvements.",
+        "Redesigned the user profile and settings interfaces and implemented an in-app account deletion request feature.",
+        "Developed the application's articles, podcasts, and video content section as part of a major product enhancement phase.",
+        "Prepared testing and production builds and managed application releases to the Apple App Store and Google Play Store."
       ],
       "logo": "images/project_images/tahara/logo.png",
       "screenshots": [
@@ -351,7 +355,6 @@ abstract final class PortfolioDataRaw {
       "title": "Nasha",
       "tagline": "Book quote extraction, categorization, and organizer utility with on-device OCR.",
       "shortDescription": "An offline-first reading companion app that extracts text from physical book pages using on-device machine learning OCR, providing structured note-taking and instant tag indexing.",
-      "myRole": "Sole creator and developer responsible for concept, UI/UX design, architecture, and complete implementation.",
       "roleContributions": [
         "Implemented on-device machine learning OCR using Google ML Kit to extract text from physical book photos without internet.",
         "Designed an offline-first SQLite database schema supporting full-text search, custom tags, and categorized quotes.",
@@ -381,7 +384,6 @@ abstract final class PortfolioDataRaw {
       "title": "All Recipes",
       "tagline": "Feature-rich culinary browsing and step-by-step cooking companion application.",
       "shortDescription": "A modern recipe discovery and culinary guide application built with Flutter, Riverpod, and Clean Architecture. Features categorized recipe exploration, detailed ingredient breakdowns, step-by-step cooking directions, nutritional analytics, and instant multi-language switching.",
-      "myRole": "Mobile Application Engineer responsible for architectural engineering, reactive state management, REST API integration, and localization.",
       "roleContributions": [
         "Architected modular feature-first Clean Architecture separating presentation, domain, and data layers.",
         "Engineered reactive state management with Riverpod (annotations & generators) for recipe feeds, categories, and bookmarks.",
@@ -417,7 +419,7 @@ abstract final class PortfolioDataRaw {
   static const String arJson = r'''{
   "name": "أحمد قرينون",
   "title": "مهندس برمجيات | تطوير الموبايل والويب | الحلول التقنية",
-  "bio": "مهندس برمجيات ومطور تطبيقات موبايل وويب، أمتلك خبرة في بناء التطبيقات باستخدام Flutter وتقنيات الويب، بما في ذلك Vue 3 وWordPress، إلى جانب إعداد مسارات CI/CD وإدارة عمليات النشر والإطلاق. كما أمتلك خبرة في الدعم الفني وتنفيذ الأنظمة البرمجية، وتحليل احتياجات العملاء وتقديم الحلول التقنية المناسبة لأعمالهم.",
+  "bio": "مهندس برمجيات ومطور تطبيقات موبايل وويب، أمتلك خبرة في تطوير التطبيقات باستخدام Flutter وتقنيات الويب، وبناء معماريات برمجية قابلة للصيانة والتوسع، وإعداد مسارات CI/CD وإدارة عمليات النشر والإطلاق. كما أمتلك خبرة في تنفيذ الأنظمة البرمجية والدعم الفني، وتحليل احتياجات الأعمال وتقديم الحلول التقنية المناسبة.",
   "socialLinks": [
     {
       "label": "لينكد إن",
@@ -450,12 +452,12 @@ abstract final class PortfolioDataRaw {
           "period": "نوفمبر 2024 – حتى الآن",
           "employmentType": "دوام كامل · عمل هجين",
           "achievements": [
-            "تصميم وبناء تطبيق موبايل من الصفر بواسطة إطار عمل Flutter، بالإضافة إلى إضافة ميزات جديدة وإصلاح الأخطاء لمشاريع قائمة.",
-            "بناء مسارات النشر والتكامل (CI/CD) باستخدام Codemagic وGitHub Actions لبيئات الاختبار (Testing) والرسمي (Production)، والإطلاق على متجري Apple App Store و Google Play Store.",
-            "التعاون مع فرق العمل متعددة التخصصات (مديري المنتجات، مصممي UI/UX، مهندسي Backend، وفرق QA) لضمان تكامل الميزات بسلاسة وتسليم منتجات برمجية عالية الجودة.",
-            "تحليل أفكار ومتطلبات العملاء، وتقديم ملاحظات تقنية استراتيجية وتقييمات للجدوى الفنية من منظور التطوير البرمجي.",
-            "إجراء اختبارات دقيقة للميزات قبل مرحلة ضمان الجودة (Pre-QA)، وتقديم دعم فني شامل بعد الإطلاق لضمان استقرار التطبيقات على المدى الطويل ورضا العملاء.",
-            "تنفيذ مهام السبرينت (Sprint) الموكلة بكفاءة، وترتيب أولويات سير العمل للالتزام المستمر بمراحل المشاريع الحرجة ومواعيد التسليم النهائية."
+            "تطوير تطبيقات الموبايل باستخدام Flutter، والمساهمة في بناء الميزات وتحسين المنتجات القائمة، إلى جانب تطوير تطبيقات جديدة من الصفر.",
+            "تولي المسؤولية التقنية عن هندسة تطبيقات الموبايل، واختيار المعماريات والمكتبات المناسبة، واتخاذ القرارات التقنية لضمان قابلية الصيانة والتوسع.",
+            "قيادة فريق تطوير الموبايل، بما يشمل التخطيط التقني وتوزيع المهام ومتابعة التنفيذ ومراجعة الكود.",
+            "تطوير ودمج الخدمات والميزات باستخدام REST APIs وFirebase، وتنفيذ حلول التتبع اللحظي للمواقع باستخدام Google Maps.",
+            "إعداد مسارات التكامل والنشر المستمر (CI/CD) باستخدام Codemagic، وإدارة عمليات تجهيز وإطلاق التطبيقات على متجري App Store وGoogle Play.",
+            "المساهمة في تطوير وتحسين تطبيقات مستخدمة فعليًا، والعمل على تسليم الميزات والمشاريع ضمن الجداول الزمنية المحددة، بما في ذلك إنجاز أحد المشاريع قبل موعده بشهر."
           ]
         }
       ]
@@ -480,9 +482,9 @@ abstract final class PortfolioDataRaw {
           "period": "مارس 2024 – أكتوبر 2024",
           "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
-            "تحليل متطلبات أعمال العملاء والتحديات التشغيلية لتحديد حلول الأنظمة المحاسبية المناسبة.",
+            "تحليل متطلبات أعمال العملاء والتحديات التشغيلية لتحديد حلول الأنظمة المحاسبية والموارد البشرية المناسبة.",
             "شرح إمكانيات المنتج واستعراض كيفية معالجة النظام لاحتياجات أعمال العملاء، ودعم أنشطة ما قبل البيع.",
-            "تهيئة وتخصيص الأنظمة المحاسبية بما يتوافق مع أنشطة العملاء التجارية ومتطلباتهم التشغيلية.",
+            "تهيئة وتخصيص الأنظمة المحاسبية والموارد البشرية بما يتوافق مع أنشطة العملاء التجارية ومتطلباتهم التشغيلية.",
             "تنفيذ عمليات نشر البرمجيات، وإعداد بيئات التشغيل، وتكوين قواعد البيانات، وحل الأعطال التقنية.",
             "تقديم الإرشاد للعملاء والتدريب عند الحاجة لدعم التبني الفعّال للنظام."
           ]
@@ -500,7 +502,7 @@ abstract final class PortfolioDataRaw {
           "achievements": [
             "بناء وتهيئة وإدارة منصة الشركة المعتمدة على نظام WordPress، وتخصيص القوالب والإضافات لتحقيق الأداء الأمثل وضمان أعلى مستويات التوافر والاستقرار.",
             "ترجمة استراتيجية الشركة وهويتها البصرية إلى بنية ويب بديهية وسهلة الاستخدام، مع ضمان توافق المنصة الرقمية باستمرار مع رؤية الشركة ورسالتها الأساسية.",
-            "إدارة منصة الشركة والإشراف على منتجات وخدماتها الرقمية عبر المنصة وإدارتها مع الحفاظ على دقة البيانات وتحسين رحلة المستخدم من البداية إلى النهاية.",
+            "إدارة منصة الشركة والإشراف على منتجات وخدماتها الرقمية مع الحفاظ على دقة البيانات وتحسين رحلة المستخدم من البداية إلى النهاية.",
             "ضمان التجاوب الكامل للمنصة عبر بيئات الهواتف المحمولة وأجهزة سطح المكتب، مع الالتزام بمعايير أداء الويب وأفضل ممارسات تحسين محركات البحث (SEO)."
           ]
         }
@@ -578,28 +580,31 @@ abstract final class PortfolioDataRaw {
     {
       "id": "time-of-necessity",
       "title": "وقت اللزوم",
-      "tagline": "خدمة طوارئ وأعطال للمركبات الثقيلة وأساطيل النقل تربط السائقين بفنيي المساعدة على الطريق.",
-      "shortDescription": "منصة متخصصة للمساعدة على الطريق مخصصة للشاحنات والمركبات الثقيلة في الحالات الحرجة. تتميز بنظام توجيه فوري للطلبات عبر نظام GPS، وحفظ الطلبات محلياً عند انقطاع الاتصال (Offline Caching)، ومسارات نشر مؤتمتة عبر Codemagic CI/CD.",
-      "myRole": "قيادة التطوير البرمجي لتطبيق الجوال لمنصة المساعدة على الطريق، بدءاً من بناء المعمارية الأساسية وحتى النشر على المتاجر.",
+      "tagline": "منصة رقمية تربط ملاك أساطيل النقل البري بالورش والميكانيكيين المتخصصين للمركبات الثقيلة.",
+      "shortDescription": "منصة ثنائية اللغة تجمع الصيانة الدورية وخدمات الطوارئ لأساطيل المركبات الثقيلة لتقليل فترات التوقف. تدير دورة الخدمة كاملةً عبر إدارة الأساطيل، والتتبع اللحظي، وعروض الأسعار، وطلبات قطع الغيار والسطحات، وتأكيد التسليم برمز PIN، وتحليلات المصروفات، والمدفوعات الآمنة، والدعم المدمج.",
       "roleContributions": [
-        "تصميم وبناء التطبيق باستخدام Flutter و Riverpod وتطبيق مبادئ Clean Architecture لضمان مرونة الصيانة وقابلية التوسع.",
-        "دمج خدمات خرائط Google والتتبع المباشر للموقع لتوجيه ومطابقة السائقين مع فنيي الصيانة لحظياً في الوقت الفعلي.",
-        "تطوير آلية التخزين المحلي والمزامنة التلقائية (Offline-First) لضمان استمرار تقديم الخدمة عند انقطاع الاتصال في الطرق البرية والمناطق النائية.",
-        "أتمتة مسارات البناء والإطلاق عبر Codemagic CI/CD وإدارة عمليات النشر على متجري Google Play و Apple App Store.",
-        "دمج أدوات Firebase و Sentry و Microsoft Clarity لمراقبة الأعطال البرمجية في الوقت الفعلي وتحليل مقاييس تفاعل وتجربة المستخدم."
+        "تصميم وهندسة وتطوير تطبيق الموبايل من الصفر باستخدام Flutter، مع تولي المسؤولية الأساسية عن القرارات التقنية، واختيار هيكلية المشروع والمكتبات وأساليب التنفيذ، لضمان بناء تطبيق قابل للصيانة والتوسع.",
+        "قيادة فريق تطوير الموبايل، وتولي مسؤولية التخطيط التقني وتوزيع المهام ومتابعة التنفيذ ومراجعة الكود واتخاذ القرارات التقنية بعد انضمام مطور موبايل آخر إلى الفريق.",
+        "تصميم وتنفيذ نظام تتبع الشاحنات بشكل لحظي باستخدام Google Maps وFirebase، لتمكين العملاء من متابعة تحرك شاحنات الخدمة نحو مواقعهم، وتتبع عملية نقل مركباتهم إلى الوجهات المطلوبة.",
+        "معالجة التحديات التقنية المعقدة المتعلقة بتتبع المواقع لحظيًا ودمج الخرائط، لتوفير رؤية مباشرة لحركة الشاحنات طوال فترة تنفيذ الخدمة.",
+        "بناء مسارات التكامل والنشر المستمر CI/CD باستخدام Codemagic، وتهيئة عمليات رفع ونشر التطبيق على متجري Apple App Store وGoogle Play Store.",
+        "إطلاق تطبيق الموبايل فعليًا على المتجرين، وتسليم المشروع بنجاح خلال 7 أشهر بدلًا من المدة المخطط لها والبالغة 8 أشهر."
       ]
     },
     {
       "id": "tahara",
       "title": "طهارة",
-      "tagline": "تطبيق تجارة إلكترونية متميز للصحة والعناية الشخصية، متكامل مع منظومة متاجر سلة (Salla).",
-      "shortDescription": "تطبيق تجارة إلكترونية شامل مبني بالاعتماد على واجهات Salla REST APIs، يتميز بتصفح سريع وسلس لكتالوج المنتجات، وإدارة قوية لحالة سلة التسوق، وتتبع تحليلي لسلوك المتسوقين.",
-      "myRole": "بناء وتطوير الوحدات البرمجية الأساسية للتجارة الإلكترونية وإدارة التكامل والربط مع منظومة منصة سلة.",
+      "tagline": "منصة رقمية متكاملة لصحة المرأة تدعم تتبع الدورة الشهرية، ومتابعة مراحل الحمل، والإرشاد الطبي بخصوصية تامة.",
+      "shortDescription": "منصة رقمية تحفظ الخصوصية وتدعم صحة المرأة عبر تتبع الدورة الشهرية ومتابعة الحمل أسبوعًا بأسبوع. تضم تسجيل الأعراض والتنبؤات والتنبيهات المخصصة، وتقارير وتقاويم تفاعلية، وجلسات ولقاءات طبية مباشرة مع أطباء متخصصين، ومدونات توعوية، مع تحكم كامل للمستخدمة ببياناتها الشخصية.",
       "roleContributions": [
-        "التكامل والربط مع واجهات Salla REST APIs لتوفير تصفح سلس لكتالوج المنتجات، وفهرسة البحث، وتحديثات المخزون في الوقت الفعلي.",
-        "بناء وإدارة حالة سلة التسوق ومراحل إتمام الطلب باحترافية مع مزامنة محلية سريعة وموثوقة.",
-        "دمج Sentry و Microsoft Clarity لرصد نقاط تعثر المستخدمين، ومعالجة تقارير الأعطال البرمجية، وتحسين مسارات إتمام الشراء ومعدلات التحويل.",
-        "إدارة وصيانة مسارات النشر المستمر عبر Codemagic CI/CD لضمان التسليم السلس والمستمر لمتجري Apple App Store و Google Play."
+        "المساهمة في تطوير وتحسين تطبيق قائم يمتلك قاعدة مستخدمين تقارب 500 ألف مستخدم، من خلال تنفيذ ميزات رئيسية وتحسينات جوهرية ضمن فريق التطوير.",
+        "دمج المتجر الإلكتروني القائم على منصة Salla داخل تطبيق الموبايل، مع تصميم وتنفيذ سلة التسوق وربطها بخدمات الـ Backend عبر REST APIs باستخدام Dio/http.",
+        "إنجاز وإطلاق تجربة التسوق داخل التطبيق خلال شهر واحد، قبل حلول شهر رمضان 2025.",
+        "تنفيذ ميزات رئيسية شملت الرسائل الإرشادية التفاعلية ضمن تقاويم الدورة الشهرية والحمل، وخصائص تعديل الحمل وإنهائه، وإصلاحات وتحسينات تقويم الدورة الشهرية.",
+        "إعادة تصميم واجهات الملف الشخصي والإعدادات، وتنفيذ خاصية تقديم طلب حذف الحساب من داخل التطبيق.",
+        "تطوير قسم المقالات والبودكاست ومقاطع الفيديو، ضمن مرحلة تطوير رئيسية لتجربة التطبيق وميزاته.",
+        "تجهيز نسخ الاختبار والإنتاج وإدارة عمليات رفع ونشر التحديثات على متجري Apple App Store وGoogle Play Store."
+
       ]
     },
     {
@@ -607,7 +612,6 @@ abstract final class PortfolioDataRaw {
       "title": "ناشا",
       "tagline": "أداة لاستخراج اقتباسات الكتب وتصنيفها وتنظيمها باستخدام التعرف الضوئي على النصوص (OCR) مباشرة من الجهاز.",
       "shortDescription": "تطبيق رفيق للقراءة يعمل دون إنترنت (Offline-First)، يستخرج النصوص من صفحات الكتب الورقية باستخدام التعرف الضوئي المعتمد على تعلّم الآلة في الجهاز، مع توفير تدوين منظم للملاحظات وفهرسة فورية بالوسوم.",
-      "myRole": "المطور والمصمم المستقل للمشروع؛ مسؤول عن الفكرة وتصميم واجهات وتجربة المستخدم (UI/UX) وبناء المعمارية البرمجية والتنفيذ بالكامل.",
       "roleContributions": [
         "توظيف تقنيات تعلّم الآلة على الجهاز عبر Google ML Kit OCR لاستخراج النصوص بدقة من صور صفحات الكتب دون الحاجة للاتصال بالإنترنت.",
         "تصميم هيكل قاعدة بيانات SQLite محلية (Offline-First) تدعم البحث النصي الكامل، وإدارة الوسوم المخصصة، وتصنيف الاقتباسات بكفاءة.",
@@ -620,7 +624,6 @@ abstract final class PortfolioDataRaw {
       "title": "جميع الوصفات",
       "tagline": "تطبيق طهي غني بالميزات لاستكشاف ألذ الوصفات ومرافقة المستخدم بخطوات تحضير تفصيلية.",
       "shortDescription": "تطبيق جوال حديث ومميز لاكتشاف وصفات الطهي ودليل الطبخ، مبني باستخدام Flutter و Riverpod ومعمارية Clean Architecture. يتميز باستعراض الوصفات المصنفة، وتفصيل المكونات، وخطوات التحضير خطوة بخطوة، والتحليلات والقيم الغذائية، مع دعم التبديل الفوري بين اللغات.",
-      "myRole": "مهندس تطبيقات جوال؛ مسؤول عن هندسة المعمارية البرمجية، وإدارة الحالة التفاعلية، والتكامل مع واجهات الـ REST API، ودعم تعدد اللغات (Localization).",
       "roleContributions": [
         "هندسة وتصميم معمارية برمجية معيارية موجهة بالميزات (Feature-First Clean Architecture) تفصل بدقة بين طبقات العرض والواجهات (Presentation) ونطاق العمل (Domain) والبيانات (Data).",
         "تطوير نظام إدارة حالة تفاعلي باستخدام Riverpod (مع Annotations و Generators) لقوائم الوصفات والتصنيفات والمفضلة بكفاءة عالية.",

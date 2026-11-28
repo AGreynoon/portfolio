@@ -155,12 +155,6 @@ class PortfolioData {
               en: pMap['shortDescription'] as String,
               ar: arProject['shortDescription'] as String,
             ),
-            myRole: pMap['myRole'] != null
-                ? LocalizedTextModel(
-                    en: pMap['myRole'] as String,
-                    ar: (arProject['myRole'] ?? pMap['myRole']) as String,
-                  )
-                : null,
             roleContributions: [
               for (int c = 0; c < enContribs.length; c++)
                 LocalizedTextModel(
