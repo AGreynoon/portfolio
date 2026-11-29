@@ -75,11 +75,12 @@ abstract final class PortfolioDataRaw {
           "period": "March 2024 – October 2024",
           "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Analyzed clients' business requirements and operational challenges to identify suitable accounting and HR software solutions.",
-            "Explained product capabilities and demonstrated how the system could address clients' business needs, supporting pre-sales activities.",
-            "Configured and customized accounting and HR systems according to clients' business activities and operational requirements.",
-            "Handled software deployment, environment setup, database configuration, and technical troubleshooting.",
-            "Provided customer guidance and occasional training to support effective system adoption."
+            "Provided direct technical support, troubleshooting technical and operational issues affecting clients' business activities, with a focus on restoring service continuity and minimizing downtime.",
+            "Took ownership of customer issues requiring development team intervention, following them through resolution, deploying fixes at client environments, and verifying their effectiveness.",
+            "Assisted clients with accounting and operational processes, including inventory counts, fiscal year-end closing, report verification, and customer account statement reconciliation.",
+            "Analyzed clients' business requirements and operational workflows, recommending practical solutions using the available system capabilities to address their needs and improve business processes.",
+            "Configured and customized accounting systems based on business requirements, guiding clients toward effective use of available features and functionalities.",
+            "Explained product capabilities and provided customer guidance and training to support effective system adoption."
           ]
         }
       ]
@@ -378,40 +379,6 @@ abstract final class PortfolioDataRaw {
       ],
       "tags": ["Flutter", "Dart", "Riverpod", "ML Kit OCR", "SQLite", "REST APIs"],
       "apkUrl": "https://drive.google.com/file/d/1OiY2B5Bkq2ftFkWe2-06vFgOBwJrNITk/view?usp=drive_link"
-    },
-    {
-      "id": "all-recipes-cooking",
-      "title": "All Recipes",
-      "tagline": "Feature-rich culinary browsing and step-by-step cooking companion application.",
-      "shortDescription": "A modern recipe discovery and culinary guide application built with Flutter, Riverpod, and Clean Architecture. Features categorized recipe exploration, detailed ingredient breakdowns, step-by-step cooking directions, nutritional analytics, and instant multi-language switching.",
-      "roleContributions": [
-        "Architected modular feature-first Clean Architecture separating presentation, domain, and data layers.",
-        "Engineered reactive state management with Riverpod (annotations & generators) for recipe feeds, categories, and bookmarks.",
-        "Integrated REST APIs using Dio with interceptors for structured JSON payload handling and error resilience.",
-        "Implemented responsive UI with ScreenUtil, Staggered Grid layouts, and shimmer loading animations.",
-        "Configured full multi-language localization (Arabic & English) with seamless runtime switching and RTL/LTR layout adaptability."
-      ],
-      "logo": "images/project_images/all-recipes-cooking/logo.png",
-      "screenshots": [
-        "images/project_images/all-recipes-cooking/01.png",
-        "images/project_images/all-recipes-cooking/02.png",
-        "images/project_images/all-recipes-cooking/03.png",
-        "images/project_images/all-recipes-cooking/04.png",
-        "images/project_images/all-recipes-cooking/05.png",
-        "images/project_images/all-recipes-cooking/06.png"
-      ],
-      "tags": [
-        "Flutter",
-        "Dart",
-        "Riverpod",
-        "Clean Architecture",
-        "REST APIs",
-        "Dio",
-        "GoRouter",
-        "Multi-Language (i18n)",
-        "ScreenUtil"
-      ],
-      "apkUrl": "https://drive.google.com/file/d/1P9PMtw8gDLqs-i4ZdF8IWyJwNclJ6i_f/view?usp=drive_link"
     }
   ]
 }''';
@@ -482,11 +449,12 @@ abstract final class PortfolioDataRaw {
           "period": "مارس 2024 – أكتوبر 2024",
           "employmentType": "دوام كامل · عمل حضوري",
           "achievements": [
-            "تحليل متطلبات أعمال العملاء والتحديات التشغيلية لتحديد حلول الأنظمة المحاسبية والموارد البشرية المناسبة.",
-            "شرح إمكانيات المنتج واستعراض كيفية معالجة النظام لاحتياجات أعمال العملاء، ودعم أنشطة ما قبل البيع.",
-            "تهيئة وتخصيص الأنظمة المحاسبية والموارد البشرية بما يتوافق مع أنشطة العملاء التجارية ومتطلباتهم التشغيلية.",
-            "تنفيذ عمليات نشر البرمجيات، وإعداد بيئات التشغيل، وتكوين قواعد البيانات، وحل الأعطال التقنية.",
-            "تقديم الإرشاد للعملاء والتدريب عند الحاجة لدعم التبني الفعّال للنظام."
+            "تقديم الدعم الفني المباشر للعملاء ومعالجة المشكلات التقنية والتشغيلية التي تؤثر على سير أعمالهم، مع الحرص على استعادة استمرارية العمل وتقليل فترات التعطل.",
+            "متابعة المشكلات التي تتطلب تدخل فريق التطوير، والتنسيق معهم حتى اكتمال الإصلاح، ثم تطبيق الحلول لدى العملاء والتحقق من فعاليتها.",
+            "مساعدة العملاء في العمليات المحاسبية والتشغيلية، بما يشمل الجرد وإغلاق السنة المالية ومراجعة التقارير وكشوف حسابات العملاء.",
+            "تحليل احتياجات العملاء وطبيعة أنشطتهم التجارية، واقتراح حلول عملية باستخدام إمكانيات النظام لتلبية متطلباتهم وتحسين تنظيم عملياتهم.",
+            "تهيئة وتخصيص الأنظمة المحاسبية وفقًا لمتطلبات الأعمال، وتوجيه العملاء إلى الاستخدام الأمثل للوظائف والإمكانيات المتاحة.",
+            "شرح إمكانيات المنتجات للعملاء وتقديم الإرشاد والتدريب اللازم لمساعدتهم على الاستفادة منها."
           ]
         }
       ]
@@ -617,19 +585,6 @@ abstract final class PortfolioDataRaw {
         "تصميم هيكل قاعدة بيانات SQLite محلية (Offline-First) تدعم البحث النصي الكامل، وإدارة الوسوم المخصصة، وتصنيف الاقتباسات بكفاءة.",
         "بناء واجهة مستخدم بسيطة ومريحة تركز على تجربة القارئ وجمالية الخطوط والقراءة الخالية تماماً من المشتتات.",
         "إدارة دورات الإصدار، وبناء حزم ملفات APK، وتوزيع النسخ مفتوحة المصدر عبر GitHub Releases."
-      ]
-    },
-    {
-      "id": "all-recipes-cooking",
-      "title": "جميع الوصفات",
-      "tagline": "تطبيق طهي غني بالميزات لاستكشاف ألذ الوصفات ومرافقة المستخدم بخطوات تحضير تفصيلية.",
-      "shortDescription": "تطبيق جوال حديث ومميز لاكتشاف وصفات الطهي ودليل الطبخ، مبني باستخدام Flutter و Riverpod ومعمارية Clean Architecture. يتميز باستعراض الوصفات المصنفة، وتفصيل المكونات، وخطوات التحضير خطوة بخطوة، والتحليلات والقيم الغذائية، مع دعم التبديل الفوري بين اللغات.",
-      "roleContributions": [
-        "هندسة وتصميم معمارية برمجية معيارية موجهة بالميزات (Feature-First Clean Architecture) تفصل بدقة بين طبقات العرض والواجهات (Presentation) ونطاق العمل (Domain) والبيانات (Data).",
-        "تطوير نظام إدارة حالة تفاعلي باستخدام Riverpod (مع Annotations و Generators) لقوائم الوصفات والتصنيفات والمفضلة بكفاءة عالية.",
-        "التكامل مع واجهات REST APIs باستخدام مكتبة Dio مع Interceptors للتعامل المنظم مع بيانات واستجابات JSON والتعافي من الأخطاء.",
-        "بناء واجهة مستخدم متجاوبة مع مختلف مقاسات الشاشات باستخدام ScreenUtil، وتخطيطات الشبكة المتفاوتة (Staggered Grid)، وتأثيرات التحميل الحركية (Shimmer).",
-        "إعداد دعم متكامل لتعدد اللغات (العربية والإنجليزية) مع التبديل الفوري أثناء التشغيل، والتكيف التلقائي والسلس مع اتجاهات التخطيط (RTL و LTR)."
       ]
     }
   ]

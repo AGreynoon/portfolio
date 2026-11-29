@@ -70,11 +70,12 @@
           "period": "March 2024 – October 2024",
           "employmentType": "Full-Time · On-site",
           "achievements": [
-            "Analyzed clients' business requirements and operational challenges to identify suitable accounting and HR software solutions.",
-            "Explained product capabilities and demonstrated how the system could address clients' business needs, supporting pre-sales activities.",
-            "Configured and customized accounting and HR systems according to clients' business activities and operational requirements.",
-            "Handled software deployment, environment setup, database configuration, and technical troubleshooting.",
-            "Provided customer guidance and occasional training to support effective system adoption."
+            "Provided direct technical support, troubleshooting technical and operational issues affecting clients' business activities, with a focus on restoring service continuity and minimizing downtime.",
+            "Took ownership of customer issues requiring development team intervention, following them through resolution, deploying fixes at client environments, and verifying their effectiveness.",
+            "Assisted clients with accounting and operational processes, including inventory counts, fiscal year-end closing, report verification, and customer account statement reconciliation.",
+            "Analyzed clients' business requirements and operational workflows, recommending practical solutions using the available system capabilities to address their needs and improve business processes.",
+            "Configured and customized accounting systems based on business requirements, guiding clients toward effective use of available features and functionalities.",
+            "Explained product capabilities and provided customer guidance and training to support effective system adoption."
           ]
         }
       ]
@@ -373,40 +374,6 @@
       ],
       "tags": ["Flutter", "Dart", "Riverpod", "ML Kit OCR", "SQLite", "REST APIs"],
       "apkUrl": "https://drive.google.com/file/d/1OiY2B5Bkq2ftFkWe2-06vFgOBwJrNITk/view?usp=drive_link"
-    },
-    {
-      "id": "all-recipes-cooking",
-      "title": "All Recipes",
-      "tagline": "Feature-rich culinary browsing and step-by-step cooking companion application.",
-      "shortDescription": "A modern recipe discovery and culinary guide application built with Flutter, Riverpod, and Clean Architecture. Features categorized recipe exploration, detailed ingredient breakdowns, step-by-step cooking directions, nutritional analytics, and instant multi-language switching.",
-      "roleContributions": [
-        "Architected modular feature-first Clean Architecture separating presentation, domain, and data layers.",
-        "Engineered reactive state management with Riverpod (annotations & generators) for recipe feeds, categories, and bookmarks.",
-        "Integrated REST APIs using Dio with interceptors for structured JSON payload handling and error resilience.",
-        "Implemented responsive UI with ScreenUtil, Staggered Grid layouts, and shimmer loading animations.",
-        "Configured full multi-language localization (Arabic & English) with seamless runtime switching and RTL/LTR layout adaptability."
-      ],
-      "logo": "images/project_images/all-recipes-cooking/logo.png",
-      "screenshots": [
-        "images/project_images/all-recipes-cooking/01.png",
-        "images/project_images/all-recipes-cooking/02.png",
-        "images/project_images/all-recipes-cooking/03.png",
-        "images/project_images/all-recipes-cooking/04.png",
-        "images/project_images/all-recipes-cooking/05.png",
-        "images/project_images/all-recipes-cooking/06.png"
-      ],
-      "tags": [
-        "Flutter",
-        "Dart",
-        "Riverpod",
-        "Clean Architecture",
-        "REST APIs",
-        "Dio",
-        "GoRouter",
-        "Multi-Language (i18n)",
-        "ScreenUtil"
-      ],
-      "apkUrl": "https://drive.google.com/file/d/1P9PMtw8gDLqs-i4ZdF8IWyJwNclJ6i_f/view?usp=drive_link"
     }
   ]
 }
